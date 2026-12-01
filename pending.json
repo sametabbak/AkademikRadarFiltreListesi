@@ -1,5 +1,83 @@
 {
-  "lastUpdated": "2026-12-01T06:30:59.413Z",
+  "lastUpdated": "2026-12-01T09:39:27.930795+00:00",
   "source": "ilan.gov.tr",
-  "ads": []
+  "ads": [
+    {
+      "university": "İSTANBUL BİLGİ ÜNİVERSİTESİ",
+      "city": "İstanbul",
+      "uniType": "Vakıf",
+      "url": "https://www.ilan.gov.tr/ilan/2309338/kamu-akademik-personel-akademik-personel-alimlari-istanbul-bilgi-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+      "ilanNo": "YOK853745",
+      "publishDate": "2026-11-30T21:00:01+00:00",
+      "deadline": "2026-12-16T23:59:00+00:00",
+      "detectedTitles": [
+        "ÖĞRETİM GÖREVLİSİ"
+      ],
+      "positions": [
+        {
+          "faculty": "Meslek Yüksekokulu",
+          "department": "Sivil Havacılık Kabin Hizmetleri Önlisans Programı",
+          "title": "ÖĞRETİM GÖREVLİSİ",
+          "count": 1,
+          "requirements": "Havacılık Yönetimi veya İşletme (Yönetim-Organizasyon) alanlarından birinden lisans veya yüksek lisans mezunu olmak, lisans veya yüksek lisans eğitimi sonrasında sivil havacılık kabin hizmetleri alanında en az 10 yıl mesleki deneyime sahip olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [
+            "Havacılık Yönetimi veya İşletme (Yönetim-Organizasyon) alanlarından birinden lisans veya yüksek lisans mezunu olmak, lisans veya yüksek lisans eğitimi sonrasında sivil havacılık kabin hizmetleri alanında en az 10 yıl mesleki deneyime sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sağlık Hizmetleri Meslek Yüksekokulu",
+          "department": "Diyaliz Önlisans Programı",
+          "title": "ÖĞRETİM GÖREVLİSİ",
+          "count": 1,
+          "requirements": "Hemşirelik alanında lisans ve tezli yüksek lisans yapmış olmak, hemodiyaliz alanında sertifika sahibi olmak veya lisans mezuniyeti sonrasında diyaliz alanında en az iki yıl mesleki (klinik) deneyime sahip olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Hemşirelik alanında lisans ve tezli yüksek lisans yapmış olmak, hemodiyaliz alanında sertifika sahibi olmak veya lisans mezuniyeti sonrasında diyaliz alanında en az iki yıl mesleki (klinik) deneyime sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sağlık Hizmetleri Meslek Yüksekokulu",
+          "department": "Anestezi Önlisans Programı",
+          "title": "ÖĞRETİM GÖREVLİSİ",
+          "count": 1,
+          "requirements": "Hemşirelik lisans mezunu olup sağlık alanında tezli yüksek lisans yapmış olmak, lisans eğitimi sonrasında anestezi alanında en az 2 yıl mesleki (yoğun bakım, ameliyathane) deneyime sahip olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Hemşirelik lisans mezunu olup sağlık alanında tezli yüksek lisans yapmış olmak, lisans eğitimi sonrasında anestezi alanında en az 2 yıl mesleki (yoğun bakım, ameliyathan.",
+            "deneyime sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "İstanbul Bilgi Üniversitesi Rektörlüğünden: ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen kadrolarına, 2547 sayılı Yükseköğretim Kanunu’nun ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav İle Giriş Sınavlarına İlişkin Usul ve Esas",
+      "applicationDocuments": []
+    }
+  ]
 }
