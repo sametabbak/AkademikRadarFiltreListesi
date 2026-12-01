@@ -1,7 +1,253 @@
 {
-  "lastUpdated": "2026-11-30T20:50:16.212064+00:00",
+  "lastUpdated": "2026-12-01T06:13:46.789764+00:00",
   "source": "ilan.gov.tr",
   "ads": [
+    {
+      "university": "İSTANBUL BİLGİ ÜNİVERSİTESİ",
+      "city": "İstanbul",
+      "uniType": "Vakıf",
+      "url": "https://www.ilan.gov.tr/ilan/2309337/kamu-akademik-personel-akademik-personel-alimlari-istanbul-bilgi-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+      "ilanNo": "YOK853744",
+      "publishDate": "2026-11-30T21:00:01+00:00",
+      "deadline": "2026-12-16T23:59:00+00:00",
+      "detectedTitles": [
+        "PROFESÖR",
+        "DR. ÖĞR. ÜYESİ",
+        "DOÇENT"
+      ],
+      "positions": [
+        {
+          "faculty": "Sağlık Bilimleri Fakültesi",
+          "department": "Çocuk Gelişimi Lisans Programı",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Çocuk Gelişimi veya Ruh Sağlığı ve Hastalıkları alanında doçentliğini almış olmak, gelişim psikolojisi ve travma alanında bilimsel yayınları bulunmak, bu alanlarda yükseköğretim kurumlarında ders vermiş olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Çocuk Gelişimi veya Ruh Sağlığı ve Hastalıkları alanında doçentliğini almış olmak, gelişim psikolojisi ve travma alanında bilimsel yayınları bulunmak, bu alanlarda yükseköğretim kurumlarında ders vermiş olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sağlık Bilimleri Fakültesi",
+          "department": "Hemşirelik Lisans Programı",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Hemşirelik Esasları alanında yüksek lisans ve doktora yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Hemşirelik Esasları alanında yüksek lisans ve doktora yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "İşletme Fakültesi",
+          "department": "Uluslararası Ticaret ve İşletmecilik Lisans Programı",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "İşletme, Uluslararası İşletmecilik, İşletme Mühendisliği, Yönetim Bilişim Sistemleri veya Teknoloji Yönetimi alanlarından birinde doktora derecesine sahip olmak; veri odaklı karar verme, yapay zekânın işletme uygulamaları, iş analitiği, dijital dönüşüm yanı sıra teknoloji yönetimi ve uluslararası işletmecilik alanlarından bir veya birkaçında çalışmaları bulunmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "İşletme, Uluslararası İşletmecilik, İşletme Mühendisliği, Yönetim Bilişim Sistemleri veya Teknoloji Yönetimi alanlarından birinde doktora derecesine sahip olmak; veri odaklı karar verme, yapay zekânın işletme uygulamaları, iş analitiği, dijital dönüşüm yanı sıra teknoloji yönetimi ve uluslararası işletmecilik alanlarından bir veya birkaçında çalışmaları bulunmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+          "department": "Mekatronik Mühendisliği Lisans Programı",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Mekatronik Mühendisliği alanında doçentlik unvanını almış olmak; kontrol teorisi ve uygulamaları ile akıllı kontrol yöntemleri konularında bilimsel yayınları bulunmak ve yükseköğretim kurumlarında lisans düzeyinde İngilizce ders verme deneyimine sahip olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Mekatronik Mühendisliği alanında doçentlik unvanını almış olmak; kontrol teorisi ve uygulamaları ile akıllı kontrol yöntemleri konularında bilimsel yayınları bulunmak ve yükseköğretim kurumlarında lisans düzeyinde İngilizce ders verme deneyimine sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mimarlık Fakültesi",
+          "department": "İç Mimarlık Lisans Programı",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "İç Mimarlık veya İç Mimarlık ve Çevre Tasarımı alanında doktora derecesine sahip olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "İç Mimarlık veya İç Mimarlık ve Çevre Tasarımı alanında doktora derecesine sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sosyal ve Beşeri Bilimler Fakültesi",
+          "department": "Psikoloji Lisans Programı",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Öğrenme-Bilişsel-Biyo-Deneysel Psikoloji alanında doçentliğini almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Öğrenme-Bilişsel-Biyo-Deneysel Psikoloji alanında doçentliğini almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "İstanbul Bilgi Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen kadrolarına, 2547 sayılı Yükseköğretim Kanunu’nun ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği’nin ilgili maddeleri uyarınca Öğretim Üyesi alınacaktır. Sıra No Fakülte Bölüm/Program/ Ana",
+      "applicationDocuments": []
+    },
+    {
+      "university": "İSTANBUL NİŞANTAŞI ÜNİVERSİTESİ",
+      "city": "İstanbul",
+      "uniType": "Vakıf",
+      "url": "https://www.ilan.gov.tr/ilan/2309335/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-istanbul-nisantasi-universitesi-rektorlugu-",
+      "ilanNo": "YOK853743",
+      "publishDate": "2026-11-30T21:00:01+00:00",
+      "deadline": null,
+      "detectedTitles": [
+        "PROFESÖR"
+      ],
+      "positions": [
+        {
+          "faculty": "FAKÜLTE/ YO/MYO",
+          "department": "BÖLÜM/ ANABİLİM DALI/ PROGRAM",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "ARANAN NİTELİKLER",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [
+            "ARANAN NİTELİKLER."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "İstanbul Nişantaşı Üniversitesi Rektörlüğünden: DÜZELTME İLANI 24/11/2026 tarihli ve 33440 sayılı Resmî Gazete’de aslına uygun olarak yayımlanan öğretim elemanı alımı ilanında yer alan; Tıp Fakültesi Radyoloji Anabilim Dalına ait kadro bilgisi sehven hatalı belirtilmiş olup, söz konusu kadro ünvanı ",
+      "applicationDocuments": []
+    },
+    {
+      "university": "MİLLİ EĞİTİM BAKANLIĞI",
+      "city": "Ankara",
+      "uniType": "Devlet",
+      "url": "https://www.ilan.gov.tr/ilan/2309334/kamu-akademik-personel-akademik-personel-alimlari-milli-egitim-bakanligi-sozlesmeli-egitim-personeli-alim-ilani",
+      "ilanNo": "DPB845626",
+      "publishDate": "2026-11-30T21:00:01+00:00",
+      "deadline": null,
+      "detectedTitles": [
+        "PROFESÖR",
+        "DOÇENT",
+        "UZMAN"
+      ],
+      "positions": [
+        {
+          "faculty": "",
+          "department": "",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "",
+          "department": "",
+          "title": "UZMAN",
+          "count": 1,
+          "requirements": "",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Millî Eğitim Bakanlığından: SÖZLEŞMELİ EĞİTİM PERSONELİ İSTİHDAMINA İLİŞKİN İLAN Millî Eğitim Bakanlığında (MEB) Millî Eğitim Akademisi Sözleşmeli Eğitim Personeli Yönetmeliği hükümleri çerçevesinde; a) 2914 sayılı Yükseköğretim Personel Kanunu’na tabi öğretim üyesi kadrolarında görev yapıyor olmak ",
+      "applicationDocuments": []
+    },
     {
       "university": "BURDUR MEHMET AKİF ERSOY ÜNİVERSİTESİ",
       "city": "Burdur",
