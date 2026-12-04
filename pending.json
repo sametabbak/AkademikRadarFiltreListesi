@@ -1,7 +1,1938 @@
 {
-  "lastUpdated": "2026-12-03T09:49:57.984713+00:00",
+  "lastUpdated": "2026-12-04T10:28:47.612503+00:00",
   "source": "ilan.gov.tr",
   "ads": [
+    {
+      "university": "TOBB EKONOMİ VE TEKNOLOJİ ÜNİVERSİTESİ",
+      "city": "Ankara",
+      "uniType": "Vakıf",
+      "url": "https://www.ilan.gov.tr/ilan/2314232/kamu-akademik-personel-akademik-personel-alimlari-tobb-ekonomi-ve-teknoloji-universitesi-duzeltme-ilani-",
+      "ilanNo": "YOK853776",
+      "publishDate": "2026-12-03T21:00:01+00:00",
+      "deadline": null,
+      "detectedTitles": [
+        "PROFESÖR"
+      ],
+      "positions": [
+        {
+          "faculty": "TIP FAKÜLTESİ",
+          "department": "Temel Tıp Bilimleri",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Eğitim Programları ve Öğretim alanında doktora derecesi sahibi olmak. Doçentliğini Tıp Eğitimi alanında almış olmak. TOBB ETÜ Akademik Yükseltme ve Atama Kriterlerinde belirtilen asgari şartlara uygun olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Eğitim Programları ve Öğretim alanında doktora derecesi sahibi olmak.",
+            "Doçentliğini Tıp Eğitimi alanında almış olmak.",
+            "TOBB ETÜ Akademik Yükseltme ve Atama Kriterlerinde belirtilen asgari şartlara uygun olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "TOBB Ekonomi ve Teknoloji Üniversitesi Rektörlüğünden DÜZELTME İLANI 03.12.2026 tarihli ve 33449 sayılı Resmî Gazete’de aslına uygun olarak yayımlanan Öğretim Üyesi alım ilanımızda tabloda belirtilen kadro aşağıdaki şekilde düzeltilmiştir. FAKÜLTE BÖLÜMÜ ANABİLİM DALI KADRO ÜNVANI KADRO SAYISI ARANA",
+      "applicationDocuments": []
+    },
+    {
+      "university": "MERSİN ÜNİVERSİTESİ",
+      "city": "Mersi̇n",
+      "uniType": "Devlet",
+      "url": "https://www.ilan.gov.tr/ilan/2314231/kamu-akademik-personel-akademik-personel-alimlari-mersin-universitesi-duzeltme-ilani-",
+      "ilanNo": "YOK853775",
+      "publishDate": "2026-12-03T21:00:01+00:00",
+      "deadline": null,
+      "detectedTitles": [
+        "PROFESÖR"
+      ],
+      "positions": [
+        {
+          "faculty": "Tıp Fakültesi",
+          "department": "Dahili Tıp Bilimleri",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Doçentliğini Tıbbi Onkoloji alanında almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Doçentliğini Tıbbi Onkoloji alanında almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Mersin Üniversitesi Rektörlüğünden DÜZELTME İLANI 03.12.2026 tarihli ve 33449 sayılı Resmî Gazete'de aslına uygun olarak yayımlanan 26-075 nolu öğretim üyesi ilan niteliği sehven hatalı yazılmış olup düzeltilmiş hali aşağıdaki gibidir. İLAN NO BİRİM BÖLÜM ANABİLİM DALI ÜNVAN DERECE ADET NİTELİK 26-0",
+      "applicationDocuments": []
+    },
+    {
+      "university": "HALİÇ ÜNİVERSİTESİ",
+      "city": "İstanbul",
+      "uniType": "Vakıf",
+      "url": "https://www.ilan.gov.tr/ilan/2314224/kamu-akademik-personel-akademik-personel-alimlari-halic-universitesi-ogretim-uyesi-alim-ilani",
+      "ilanNo": "YOK853774",
+      "publishDate": "2026-12-03T21:00:01+00:00",
+      "deadline": "2026-12-21T23:59:00+00:00",
+      "detectedTitles": [
+        "PROFESÖR",
+        "DOÇENT",
+        "DR. ÖĞR. ÜYESİ"
+      ],
+      "positions": [
+        {
+          "faculty": "Fen Edebiyat Fakültesi",
+          "department": "Moleküler Biyoloji ve Genetik Bölümü",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Doktora derecesini ve Doçentlik unvanını Biyoloji bilim alanında almış olmak. Genetik, Moleküler Biyoloji, Nörobilim, Çevresel Toksikoloji ve Nanoteknoloji alanlarında uluslararası ve ulusal proje deneyimi ve bilimsel çalışmaları olmak. Doktora sırasında ve doktora sonrasında araştırmalar yapmak için en az altı ay yurt dışında bulunmuş olmak. Son 10 (on) yılda Web of Science indeksli dergilerde yayımlanan makalesi bulunmuş olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Fen Bilimleri",
+          "sartlar": [
+            "Doktora derecesini ve Doçentlik unvanını Biyoloji bilim alanında almış olmak.",
+            "Genetik, Moleküler Biyoloji, Nörobilim, Çevresel Toksikoloji ve Nanoteknoloji alanlarında uluslararası ve ulusal proje deneyimi ve bilimsel çalışmaları olmak.",
+            "Doktora sırasında ve doktora sonrasında araştırmalar yapmak için en az altı ay yurt dışında bulunmuş olmak.",
+            "Son 10 (on) yılda Web of Science indeksli dergilerde yayımlanan makalesi bulunmuş olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Fen Edebiyat Fakültesi",
+          "department": "Moleküler Biyoloji ve Genetik Bölümü",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Lisans, yüksek lisans ve doktora derecelerini Biyoloji bilim alanında almış olmak. Doçent unvanını Biyoloji bilim alanından almış olmak. Genetik, Moleküler Biyoloji, Hücre Biyolojisi ve Nörotoksikoloji alanlarında akademik çalışmalar yapmış olmak. Son 5 (beş) yılda Web of Science indeksli dergilerde yayımlananmakalesi bulunmuş olmak. Doktora sırasında ve doktora sonrasında araştırmalar yapmak için en az altı ay yurt dışında bulunmuş olmak. Yükseköğretim kurumlarında yabancı dil öğretimi ve yabancı dilde öğretim yapılmasında uyulacak esaslara ilişkin yönetmelikte belirlenen yeterliliğe sahip olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Fen Bilimleri",
+          "sartlar": [
+            "Lisans, yüksek lisans ve doktora derecelerini Biyoloji bilim alanında almış olmak.",
+            "Doçent unvanını Biyoloji bilim alanından almış olmak.",
+            "Genetik, Moleküler Biyoloji, Hücre Biyolojisi ve Nörotoksikoloji alanlarında akademik çalışmalar yapmış olmak.",
+            "Son 5 (beş) yılda Web of Science indeksli dergilerde yayımlananmakalesi bulunmuş olmak.",
+            "Doktora sırasında ve doktora sonrasında araştırmalar yapmak için en az altı ay yurt dışında bulunmuş olmak.",
+            "Yükseköğretim kurumlarında yabancı dil öğretimi ve yabancı dilde öğretim yapılmasında uyulacak esaslara ilişkin yönetmelikte belirlenen yeterliliğe sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Fen Edebiyat Fakültesi",
+          "department": "Psikoloji",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Lisans derecesini Psikoloji, Yüksek Lisans derecesini Klinik Psikoloji ve Doktora derecesini Psikoloji ana bilim dallarından almış olmak. Travma Sonrası Stres Bozukluğu ile ilgili çalışmalar yapmış olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Filoloji",
+          "sartlar": [
+            "Lisans derecesini Psikoloji, Yüksek Lisans derecesini Klinik Psikoloji ve Doktora derecesini Psikoloji ana bilim dallarından almış olmak.",
+            "Travma Sonrası Stres Bozukluğu ile ilgili çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Fen Edebiyat Fakültesi",
+          "department": "Psikoloji",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Psikoloji alanında yüksek lisans, Psikolojik Danışmanlık ve Rehberlik alanında doktora yapmış olmak. Davranışsal bağımlılıklar, araştırma yöntemleri ve postmodern terapi yaklaşımları üzerine bilimselyayınları bulunmak. Bireysel, çift ve aile terapisi alanlarında ders verme ve süpervizyon deneyimine sahip olmak. Yükseköğretim kurumlarında yabancı dil öğretimi ve yabancı dilde öğretim yapılmasında uyulacak esaslara ilişkin yönetmelikte belirlenen yeterliğe sahip olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Filoloji",
+          "sartlar": [
+            "Psikoloji alanında yüksek lisans, Psikolojik Danışmanlık ve Rehberlik alanında doktora yapmış olmak.",
+            "Davranışsal bağımlılıklar, araştırma yöntemleri ve postmodern terapi yaklaşımları üzerine bilimselyayınları bulunmak.",
+            "Bireysel, çift ve aile terapisi alanlarında ders verme ve süpervizyon deneyimine sahip olmak.",
+            "Yükseköğretim kurumlarında yabancı dil öğretimi ve yabancı dilde öğretim yapılmasında uyulacak esaslara ilişkin yönetmelikte belirlenen yeterliğe sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Haliç Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen akademik birimlerine 2547 sayılı Yükseköğretim Kanunu ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ve Haliç Üniversitesi Akademik Yükseltme ve Atama Yönergesinin ilgili maddeleri uyarınca, Ünivers",
+      "applicationDocuments": []
+    },
+    {
+      "university": "ALANYA ÜNİVERSİTESİ",
+      "city": "Antalya",
+      "uniType": "Vakıf",
+      "url": "https://www.ilan.gov.tr/ilan/2314203/kamu-akademik-personel-akademik-personel-alimlari-alanya-universitesi-ogretim-uyesi-alim-ilani",
+      "ilanNo": "YOK853773",
+      "publishDate": "2026-12-03T21:00:01+00:00",
+      "deadline": "2026-12-18T23:59:00+00:00",
+      "detectedTitles": [
+        "PROFESÖR",
+        "DOÇENT",
+        "DR. ÖĞR. ÜYESİ"
+      ],
+      "positions": [
+        {
+          "faculty": "İktisadi İdari ve Sosyal Bilimler Fakültesi",
+          "department": "Yönetim Bilişim Sistemleri (İngilizce)",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Endüstri Mühendisliği alanında lisans mezunu olmak. Kentleşme ve Çevre Sorunları alanında Doçentlik unvanına sahip olmak. Üniversitelerde en az 10 yıl çalışma deneyimine sahip olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Endüstri Mühendisliği alanında lisans mezunu olmak.",
+            "Kentleşme ve Çevre Sorunları alanında Doçentlik unvanına sahip olmak.",
+            "Üniversitelerde en az 10 yıl çalışma deneyimine sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "İktisadi İdari ve Sosyal Bilimler Fakültesi",
+          "department": "İşletme",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "İşletme veya iktisat alanında doçentlik unvanını almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "İşletme veya iktisat alanında doçentlik unvanını almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sağlık Bilimleri Fakültesi",
+          "department": "Ebelik",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Kadın hastalıkları ve doğum alanında doçentlik unvanına sahip olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Kadın hastalıkları ve doğum alanında doçentlik unvanına sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+          "department": "Endüstriyel Tasarım",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Mimarlık alanında Doçentlik unvanına sahip olmak. Üniversitelerde en az 5 yıl çalışma deneyimine sahip olmak. SSCI kapsamında taranan dergilerde yayınlanmış en az 5 bilimsel yayına sahip olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Mimarlık alanında Doçentlik unvanına sahip olmak.",
+            "Üniversitelerde en az 5 yıl çalışma deneyimine sahip olmak.",
+            "SSCI kapsamında taranan dergilerde yayınlanmış en az 5 bilimsel yayına sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "İktisadi İdari ve Sosyal Bilimler Fakültesi",
+          "department": "Yönetim Bilişim Sistemleri (İngilizce)",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentliğini İnşaat Mühendisliği alanında almış olmak. YDS’den en az 85 puan almak veya Yükseköğretim Kurulu Başkanlığı tarafından eşdeğerliği kabul edilen bir yabancı dil sınavından bu puana denk bir İngilizce puanına sahip olmak. SCI-Expanded kapsamında taranan dergilerde yayınlanmış en az 5 bilimsel yayına sahip olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Doçentliğini İnşaat Mühendisliği alanında almış olmak.",
+            "YDS’den en az 85 puan almak veya Yükseköğretim Kurulu Başkanlığı tarafından eşdeğerliği kabul edilen bir yabancı dil sınavından bu puana denk bir İngilizce puanına sahip olmak.",
+            "SCI-Expanded kapsamında taranan dergilerde yayınlanmış en az 5 bilimsel yayına sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "İktisadi İdari ve Sosyal Bilimler Fakültesi",
+          "department": "İşletme",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "İşletme alanında doktora derecesine sahip olmak. Yönetim Bilişim Sistemleri alanında doçentlik ünvanına sahip olmak. SSCI kapsamında taranan dergilerde yayınlanmış en az 5 bilimsel yayına sahip olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "İşletme alanında doktora derecesine sahip olmak.",
+            "Yönetim Bilişim Sistemleri alanında doçentlik ünvanına sahip olmak.",
+            "SSCI kapsamında taranan dergilerde yayınlanmış en az 5 bilimsel yayına sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "İktisadi İdari ve Sosyal Bilimler Fakültesi",
+          "department": "Uluslararası Ticaret ve Lojistik (İngilizce)",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "İşletme Lisans, Yüksek Lisans ve Doktora derecesine sahip olmak. Üniversitelerde en az 5 yıl çalışma deneyimine sahip olmak. YDS’den en az 90 puan almak veya Yükseköğretim Kurulu Başkanlığı tarafından eşdeğerliği kabul edilen bir yabancı dil sınavından bu puana denk bir İngilizce puanına sahip olmak. Tr dizin kapsamında taranan dergilerde yayınlanmış en az 4 bilimsel yayına sahip olmak. Endüstri 5.0 alanında bilimsel çalışması olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 90,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "İşletme Lisans, Yüksek Lisans ve Doktora derecesine sahip olmak.",
+            "Üniversitelerde en az 5 yıl çalışma deneyimine sahip olmak.",
+            "YDS’den en az 90 puan almak veya Yükseköğretim Kurulu Başkanlığı tarafından eşdeğerliği kabul edilen bir yabancı dil sınavından bu puana denk bir İngilizce puanına sahip olmak.",
+            "Tr dizin kapsamında taranan dergilerde yayınlanmış en az 4 bilimsel yayına sahip olmak.",
+            "Endüstri 5.0 alanında bilimsel çalışması olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+          "department": "Endüstriyel Tasarım",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Endüstriyel Tasarım, Endüstri Ürünleri Tasarımı veya Grafik Tasarımı alanlarının birinde Sanatta yeterlik veya doktora derecesine sahip olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Endüstriyel Tasarım, Endüstri Ürünleri Tasarımı veya Grafik Tasarımı alanlarının birinde Sanatta yeterlik veya doktora derecesine sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sanat ve Tasarım Fakültesi",
+          "department": "Gastronomi ve Mutfak Sanatları (İngilizce)",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Gıda Mühendisliği bölümünden Lisans ve Yüksek Lisans mezunu olmak. Gastronomi ve Mutfak Sanatları bölümünde Doktora derecesine sahip olmak. Üniversitelerde en az 5 yıl çalışma deneyimine sahip olmak. YDS’den en az 90 puan almak veya Yükseköğretim Kurulu Başkanlığı tarafından eşdeğerliği kabul edilen bir yabancı dil sınavından bu puana denk bir İngilizce puanına sahip olmak. Tr dizin kapsamında taranan dergilerde yayınlanmış en az 5 bilimsel yayına sahip olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 90,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Güzel Sanatlar",
+          "sartlar": [
+            "Gıda Mühendisliği bölümünden Lisans ve Yüksek Lisans mezunu olmak.",
+            "Gastronomi ve Mutfak Sanatları bölümünde Doktora derecesine sahip olmak.",
+            "Üniversitelerde en az 5 yıl çalışma deneyimine sahip olmak.",
+            "YDS’den en az 90 puan almak veya Yükseköğretim Kurulu Başkanlığı tarafından eşdeğerliği kabul edilen bir yabancı dil sınavından bu puana denk bir İngilizce puanına sahip olmak.",
+            "Tr dizin kapsamında taranan dergilerde yayınlanmış en az 5 bilimsel yayına sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+          "department": "Bilgisayar Mühendisliği (İngilizce)",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği alanında Doktora mezunu olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Bilgisayar Mühendisliği alanında Doktora mezunu olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Alanya Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği çerçevesinde Öğretim Elemanı istihdam edilecektir. Öğretim Üyesi Kadrosuna Müracaat Edecek Adaylardan İstenen Evraklar 1. 657 sayılı Devlet ",
+      "applicationDocuments": []
+    },
+    {
+      "university": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ",
+      "city": "Karaman",
+      "uniType": "Devlet",
+      "url": "https://www.ilan.gov.tr/ilan/2314191/kamu-akademik-personel-akademik-personel-alimlari-karamanoglu mehmetbey universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+      "ilanNo": "YOK853772",
+      "publishDate": "2026-12-03T21:00:01+00:00",
+      "deadline": null,
+      "detectedTitles": [
+        "DOÇENT",
+        "DR. ÖĞR. ÜYESİ"
+      ],
+      "positions": [
+        {
+          "faculty": "Tıp Fakültesi",
+          "department": "Dahili Tıp Bilimleri",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Uzmanlığını İç Hastalıkları ve yan dal uzmanlığını Erişkin Alerji ve İmmünoloji alanlarında almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": 3,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Uzmanlığını İç Hastalıkları ve yan dal uzmanlığını Erişkin Alerji ve İmmünoloji alanlarında almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Tıp Fakültesi",
+          "department": "Temel Tıp Bilimleri",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Uzmanlığını Tıbbi Histoloji ve Embriyoloji alanında almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": 4,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Uzmanlığını Tıbbi Histoloji ve Embriyoloji alanında almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Ahmet Keleşoğlu Diş Hekimliği Fakültesi",
+          "department": "Klinik Bilimler",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Uzmanlığını Ortodonti alanında almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": 4,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Uzmanlığını Ortodonti alanında almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Karamanoğlu Mehmetbey Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 2547 sayılı Yükseköğretim Kanunu ile Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği’nin ilgili maddeleri gereğince öğretim üyesi alınacaktır. NO FAKÜLTE/ REKTÖRLÜK/MYO BÖLÜ",
+      "applicationDocuments": []
+    },
+    {
+      "university": "GİRESUN ÜNİVERSİTESİ",
+      "city": "Gi̇resun",
+      "uniType": "Devlet",
+      "url": "https://www.ilan.gov.tr/ilan/2314178/kamu-akademik-personel-akademik-personel-alimlari-giresun universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+      "ilanNo": "YOK853771",
+      "publishDate": "2026-12-03T21:00:01+00:00",
+      "deadline": "2026-12-18T23:59:00+00:00",
+      "detectedTitles": [
+        "PROFESÖR",
+        "DOÇENT",
+        "UZMAN"
+      ],
+      "positions": [
+        {
+          "faculty": "",
+          "department": "",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "",
+          "department": "",
+          "title": "UZMAN",
+          "count": 1,
+          "requirements": "",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Giresun Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemiz birimlerine 2547 sayılı Yükseköğretim Kanunu, 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesi, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ve Giresun Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönerge",
+      "applicationDocuments": []
+    },
+    {
+      "university": "BATMAN ÜNİVERSİTESİ",
+      "city": "Batman",
+      "uniType": "Devlet",
+      "url": "https://www.ilan.gov.tr/ilan/2314172/kamu-akademik-personel-akademik-personel-alimlari-batman universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+      "ilanNo": "YOK853770",
+      "publishDate": "2026-12-03T21:00:01+00:00",
+      "deadline": null,
+      "detectedTitles": [
+        "DOÇENT",
+        "DR. ÖĞR. ÜYESİ"
+      ],
+      "positions": [
+        {
+          "faculty": "FEN-EDEBİYAT FAKÜLTESİ",
+          "department": "MATEMATİK MATEMATİKSEL FİZİK",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Matematik alanında doçent ünvanı almış olup uygulamalı matematik ve matematiksel fizik alanlarında bilimsel çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Fen Bilimleri",
+          "sartlar": [
+            "Matematik alanında doçent ünvanı almış olup uygulamalı matematik ve matematiksel fizik alanlarında bilimsel çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "FEN-EDEBİYAT FAKÜLTESİ",
+          "department": "SANAT TARİHİ SANAT TARİHİ",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Sanat Tarihi veya Arkeoloji alanında doçent ünvanı almış olup kentsel arkeoloji ve erken tunç çağı alanlarında bilimsel çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Filoloji",
+          "sartlar": [
+            "Sanat Tarihi veya Arkeoloji alanında doçent ünvanı almış olup kentsel arkeoloji ve erken tunç çağı alanlarında bilimsel çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "FEN-EDEBİYAT FAKÜLTESİ",
+          "department": "SOSYOLOJİ SOSYOMETRİ",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Sosyoloji alanında doçent ünvanı almış olup gençlik sosyolojisi ve boş zaman sosyolojisi alanlarında bilimsel çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Filoloji",
+          "sartlar": [
+            "Sosyoloji alanında doçent ünvanı almış olup gençlik sosyolojisi ve boş zaman sosyolojisi alanlarında bilimsel çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "FEN-EDEBİYAT FAKÜLTESİ",
+          "department": "TARİH TÜRKİYE CUMHURİYET TARİHİ",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Atatürk İlkeleri ve Cumhuriyet Tarihi alanında doçent ünvanı almış olup Atatürk İlkeleri ve Cumhuriyet Tarihi ile Sosyal Tarih alanlarında bilimsel çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Filoloji",
+          "sartlar": [
+            "Atatürk İlkeleri ve Cumhuriyet Tarihi alanında doçent ünvanı almış olup Atatürk İlkeleri ve Cumhuriyet Tarihi ile Sosyal Tarih alanlarında bilimsel çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "BEŞİRİ ORGANİZE SANAYİ BÖLGESİ MYO",
+          "department": "TEKSTİL GİYİM AYAKKABI VE DERİ TEKSTİL TEKNOLOJİSİ",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Tekstil Bilimleri ve Mühendisliği veya Makine Mühendisliği alanında doçent ünvanı almış olup malzeme tasarım ve davranışları ile kompozit malzemeler konularında çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [
+            "Tekstil Bilimleri ve Mühendisliği veya Makine Mühendisliği alanında doçent ünvanı almış olup malzeme tasarım ve davranışları ile kompozit malzemeler konularında çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "DİŞ HEKİMLİĞİ FAKÜLTESİ",
+          "department": "KLİNİK BİLİMLER PROTETİK DİŞ TEDAVİSİ",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Protetik Diş Tedavisi alanında uzmanlık yapmış olup dental seramik restorasyonların rezinle tamiri konusunda bilimsel çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Protetik Diş Tedavisi alanında uzmanlık yapmış olup dental seramik restorasyonların rezinle tamiri konusunda bilimsel çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "DİŞ HEKİMLİĞİ FAKÜLTESİ",
+          "department": "KLİNİK BİLİMLER ENDODONTİ",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Endodonti alanında uzmanlık yapmış olup diş hekimliğinde kaygı düzeylerinin değerlendirilmesi konusunda bilimsel çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Endodonti alanında uzmanlık yapmış olup diş hekimliğinde kaygı düzeylerinin değerlendirilmesi konusunda bilimsel çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "İKTİSADİ VE İDARİ BİLİMLER FAKÜLTESİ",
+          "department": "İKTİSAT İKTİSAT TEORİSİ",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "İktisat alanında doktora yapmış olup enerji ekonomisi ve suç ekonomisi alanlarında çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "İktisat alanında doktora yapmış olup enerji ekonomisi ve suç ekonomisi alanlarında çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "TEKNİK BİLİMLER MYO",
+          "department": "KİMYA VE KİMYASAL İŞLEME TEKNOLOJİLERİ KİMYA TEKNOLOJİSİ",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Kimya anabilim dalında doktora yapmış olup fotoduyarlaştırıcı, membranlı süreçler ve enerji depolama alanlarında çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Fen Bilimleri",
+          "sartlar": [
+            "Kimya anabilim dalında doktora yapmış olup fotoduyarlaştırıcı, membranlı süreçler ve enerji depolama alanlarında çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Batman Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ile Batman Üniversitesi Akademik Yükseltilme ve Atanma Kriterleri Yönergesi doğrultusunda Profesör, Doçent",
+      "applicationDocuments": []
+    },
+    {
+      "university": "BAHÇEŞEHİR ÜNİVERSİTESİ",
+      "city": "İstanbul",
+      "uniType": "Vakıf",
+      "url": "https://www.ilan.gov.tr/ilan/2314170/kamu-akademik-personel-akademik-personel-alimlari-bahcesehir-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
+      "ilanNo": "YOK853769",
+      "publishDate": "2026-12-03T21:00:01+00:00",
+      "deadline": null,
+      "detectedTitles": [
+        "PROFESÖR"
+      ],
+      "positions": [
+        {
+          "faculty": "HUKUK FAKÜLTESİ",
+          "department": "ÖZEL HUKUK BÖLÜMÜ",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "İş ve Sosyal Güvenlik Hukuku alanında doçentlik unvanı almış olmak. Teknolojik gelişmelerin iş hukuku üzerindeki etkileri; bireysel iş hukuku ve toplu iş hukuku alanında ulusal ve uluslararası bilimsel yayınları bulunmak",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Hukuk",
+          "sartlar": [
+            "İş ve Sosyal Güvenlik Hukuku alanında doçentlik unvanı almış olmak.",
+            "Teknolojik gelişmelerin iş hukuku üzerindeki etkileri; bireysel iş hukuku ve toplu iş hukuku alanında ulusal ve uluslararası bilimsel yayınları bulunmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "HUKUK FAKÜLTESİ",
+          "department": "ÖZEL HUKUK BÖLÜMÜ",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Medeni Hukuk alanında doçentlik ünvanı almış olmak. Borçlar hukuku, sözleşmeler hukuku, inşaat hukuku ve tüketici hukuku alanlarında ders vermek ile ulusal ve uluslararası bilimsel yayınları bulunmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Hukuk",
+          "sartlar": [
+            "Medeni Hukuk alanında doçentlik ünvanı almış olmak.",
+            "Borçlar hukuku, sözleşmeler hukuku, inşaat hukuku ve tüketici hukuku alanlarında ders vermek ile ulusal ve uluslararası bilimsel yayınları bulunmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "HUKUK FAKÜLTESİ",
+          "department": "ÖZEL HUKUK BÖLÜMÜ",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Deniz hukuku alanında doçent unvanı almış olmak. Deniz ticareti hukuku, taşıma hukuku ve sigorta hukuku alanlarında ders vermek ile ulusal ve uluslararası bilimsel yayınları bulunmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Hukuk",
+          "sartlar": [
+            "Deniz hukuku alanında doçent unvanı almış olmak.",
+            "Deniz ticareti hukuku, taşıma hukuku ve sigorta hukuku alanlarında ders vermek ile ulusal ve uluslararası bilimsel yayınları bulunmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Bahçeşehir Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği”, “Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılma",
+      "applicationDocuments": []
+    },
+    {
+      "university": "KARADENİZ TEKNİK ÜNİVERSİTESİ",
+      "city": "Trabzon",
+      "uniType": "Devlet",
+      "url": "https://www.ilan.gov.tr/ilan/2314151/kamu-akademik-personel-akademik-personel-alimlari-karadeniz-teknik-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+      "ilanNo": "YOK853768",
+      "publishDate": "2026-12-03T21:00:01+00:00",
+      "deadline": null,
+      "detectedTitles": [
+        "DOÇENT",
+        "DR. ÖĞR. ÜYESİ",
+        "PROFESÖR"
+      ],
+      "positions": [
+        {
+          "faculty": "Tıp Fakültesi Cerrahi Tıp Bilimleri Bölümü Kalp ve Damar Cerrahisi Anabilim Dalı",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentliğini Kalp ve Damar Cerrahisi bilim alanında almış olmak. Minimal invaziv extracorporeal sistem (MiECC ) konusunda çalışma yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Doçentliğini Kalp ve Damar Cerrahisi bilim alanında almış olmak.",
+            "Minimal invaziv extracorporeal sistem (MiECC ) konusunda çalışma yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Deri ve Zührevi Hastalıklar Anabilim Dalı",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentliğini Deri ve Zührevi Hastalıkları bilim alanında almış olmak. Deri kanserleri konusunda çalışma yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Doçentliğini Deri ve Zührevi Hastalıkları bilim alanında almış olmak.",
+            "Deri kanserleri konusunda çalışma yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Tıp Fakültesi Dahili Tıp Bilimleri Bölümü İç Hastalıkları Anabilim Dalı",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentliğini Tıbbi Onkoloji (İç Hastalıkları) bilim alanında almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Doçentliğini Tıbbi Onkoloji (İç Hastalıkları) bilim alanında almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Enfeksiyon Hastalıkları Anabilim Dalı",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentliğini Enfeksiyon Hastalıkları ve Klinik Mikrobiyoloji bilim alanında almış olmak. Salgın, viral hemorajik ateş ve nötropenik hastalar ile ilgili çalışma yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Doçentliğini Enfeksiyon Hastalıkları ve Klinik Mikrobiyoloji bilim alanında almış olmak.",
+            "Salgın, viral hemorajik ateş ve nötropenik hastalar ile ilgili çalışma yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Enfeksiyon Hastalıkları Anabilim Dalı",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentliğini Enfeksiyon Hastalıkları ve Klinik Mikrobiyoloji bilim alanında almış olmak. Salgın, viral hemorajik ateş ve nötropenik hastalar ile ilgili çalışma yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Doçentliğini Enfeksiyon Hastalıkları ve Klinik Mikrobiyoloji bilim alanında almış olmak.",
+            "Salgın, viral hemorajik ateş ve nötropenik hastalar ile ilgili çalışma yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Göğüs Hastalıkları Anabilim Dalı",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentliğini Yoğun Bakım bilim alanında almış olmak. Medikal simülasyon eğitimi almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Doçentliğini Yoğun Bakım bilim alanında almış olmak.",
+            "Medikal simülasyon eğitimi almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Radyoloji Anabilim Dalı",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentliğini Radyoloji bilim alanında almış olmak. Sol atrium hacmi konusunda çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Doçentliğini Radyoloji bilim alanında almış olmak.",
+            "Sol atrium hacmi konusunda çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Tıp Fakültesi Temel Tıp Bilimleri Bölümü Fizyoloji Anabilim Dalı",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Fizyoloji alanında doktora yapmış olmak ve doçentliğini Fizyoloji bilim alanında almış olmak. Nöropatik ağrı, nöropeptidler, elektrofizyoloji ve epileptiform aktivite konularında çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Fizyoloji alanında doktora yapmış olmak ve doçentliğini Fizyoloji bilim alanında almış olmak.",
+            "Nöropatik ağrı, nöropeptidler, elektrofizyoloji ve epileptiform aktivite konularında çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Tıp Fakültesi Cerrahi Tıp Bilimleri Bölümü Kadın Hastalıkları ve Doğum Anabilim Dalı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Jinekolojik Onkoloji Cerrahisi yan dal uzmanı olmak. Nadir servikal tümörlerin histopatolojik sınıflandırılması konusunda çalışma yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Jinekolojik Onkoloji Cerrahisi yan dal uzmanı olmak.",
+            "Nadir servikal tümörlerin histopatolojik sınıflandırılması konusunda çalışma yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Adli Tıp Anabilim Dalı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Adli Tıp uzmanı olmak. Çocukluk çağı batın travmaları ve çocuk istismarı konularında çalışma yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Adli Tıp uzmanı olmak.",
+            "Çocukluk çağı batın travmaları ve çocuk istismarı konularında çalışma yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Deri ve Zührevi Hastalıklar Anabilim Dalı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Deri ve Zührevi Hastalıklar uzmanı olmak. Dermatoalerji alanında çalışma yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Deri ve Zührevi Hastalıklar uzmanı olmak.",
+            "Dermatoalerji alanında çalışma yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Fizik Tedavi ve Rehabilitasyon Anabilim Dalı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 2,
+          "requirements": "Fiziksel Tıp ve Rehabilitasyon uzmanı olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Fiziksel Tıp ve Rehabilitasyon uzmanı olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Tıp Fakültesi Dahili Tıp Bilimleri Bölümü İç Hastalıkları Anabilim Dalı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Tıbbi Onkoloji yan dal uzmanı olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Tıbbi Onkoloji yan dal uzmanı olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Tıp Fakültesi Dahili Tıp Bilimleri Bölümü İç Hastalıkları Anabilim Dalı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Romatoloji yan dal uzmanı olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Romatoloji yan dal uzmanı olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Tıp Fakültesi Dahili Tıp Bilimleri Bölümü İç Hastalıkları Anabilim Dalı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 2,
+          "requirements": "Nefroloji yan dal uzmanı olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Nefroloji yan dal uzmanı olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Tıp Fakültesi Dahili Tıp Bilimleri Bölümü İç Hastalıkları Anabilim Dalı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 2,
+          "requirements": "Endokrinoloji ve Metabolizma Hastalıkları yan dal uzmanı olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Endokrinoloji ve Metabolizma Hastalıkları yan dal uzmanı olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Tıp Fakültesi Temel Tıp Bilimleri Bölümü Tıbbi Biyokimya Anabilim Dalı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Tıbbi Biyokimya uzmanı olmak veya Tıbbi Biyokimya anabilim dalında doktora yapmış olmak. En az 2 (iki) TÜBİTAK 1001, TÜBİTAK TEYDEB veya TÜSEB projesinde yürütücü veya araştırmacı/bursiyer olarak çalışmış veya çalışıyor olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Tıbbi Biyokimya uzmanı olmak veya Tıbbi Biyokimya anabilim dalında doktora yapmış olmak.",
+            "En az 2 (iki) TÜBİTAK 1001, TÜBİTAK TEYDEB veya TÜSEB projesinde yürütücü veya araştırmacı/bursiyer olarak çalışmış veya çalışıyor olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Diş Hekimliği Fakültesi Klinik Bilimler Bölümü Ortodonti Anabilim Dalı",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Uzmanlığını ve doçentliğini ilgili alanda almış olmak. Şeffak plak tedavilerinde ankraj kontrolü üzerine klinik çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Uzmanlığını ve doçentliğini ilgili alanda almış olmak.",
+            "Şeffak plak tedavilerinde ankraj kontrolü üzerine klinik çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Diş Hekimliği Fakültesi Klinik Bilimler Bölümü Ağız, Diş ve Çene Cerrahisi Anabilim Dalı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "İlgili alanda uzmanlığını almış olmak. Transnazal implantlar ve temporomandibular eklem bozukluklarının lazer/egzersiz yöntemleriyle tedavileri konularında çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "İlgili alanda uzmanlığını almış olmak.",
+            "Transnazal implantlar ve temporomandibular eklem bozukluklarının lazer/egzersiz yöntemleriyle tedavileri konularında çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Diş Hekimliği Fakültesi Klinik Bilimler Bölümü Pedodonti Anabilim Dalı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "İlgili alanda uzmanlığını almış olmak. Diş hekimliği eğitiminde yenilikçi öğretim ve değerlendirme yöntemleri ve moleküler docking yöntemiyle ilaç geliştirme konularında çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "İlgili alanda uzmanlığını almış olmak.",
+            "Diş hekimliği eğitiminde yenilikçi öğretim ve değerlendirme yöntemleri ve moleküler docking yöntemiyle ilaç geliştirme konularında çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Eczacılık Fakültesi Temel Eczacılık Bilimleri Bölümü Analitik Kimya Anabilim Dalı",
+          "department": "",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Doçentliğini Eczacılıkta Analitik Kimya bilim alanında almış olmak. Elektrokimyasal yöntemlerle ilaç etken maddelerinin analizi konusunda çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Doçentliğini Eczacılıkta Analitik Kimya bilim alanında almış olmak.",
+            "Elektrokimyasal yöntemlerle ilaç etken maddelerinin analizi konusunda çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Edebiyat Fakültesi Psikoloji Bölümü Uygulamalı Psikoloji Anabilim Dalı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Klinik Psikoloji alanında doktora yapmış olmak. İnfertilite, perinatal ruh sağlığı ve kişilerarası duygu düzenleme konularında çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Filoloji",
+          "sartlar": [
+            "Klinik Psikoloji alanında doktora yapmış olmak.",
+            "İnfertilite, perinatal ruh sağlığı ve kişilerarası duygu düzenleme konularında çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Fen Fakültesi Kimya Bölümü Anorganik Kimya Anabilim Dalı",
+          "department": "",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Doçentliğini Kimya bilim lanında almış olmak. Gümüş, paladyum ve platin komplekslerinin sentezi, antimikrobiyal, antikanser ve antianjiyogenik etkileri konularında çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Fen Bilimleri",
+          "sartlar": [
+            "Doçentliğini Kimya bilim lanında almış olmak.",
+            "Gümüş, paladyum ve platin komplekslerinin sentezi, antimikrobiyal, antikanser ve antianjiyogenik etkileri konularında çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Fen Fakültesi Bilgisayar Bilimleri Bölümü Bilgisayar Bilimleri Anabilim Dalı",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentliğini Bilgisayar Bilimleri ve Mühendisliği bilim alanında almış olmak. Doğal dil işleme ve matris faktörizasyonu konularında çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Fen Bilimleri",
+          "sartlar": [
+            "Doçentliğini Bilgisayar Bilimleri ve Mühendisliği bilim alanında almış olmak.",
+            "Doğal dil işleme ve matris faktörizasyonu konularında çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Fen Fakültesi Bilgisayar Bilimleri Bölümü Bilgisayar Bilimleri Anabilim Dalı",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentliğini Bilgisayar Bilimleri ve Mühendisliği bilim alanında almış olmak. Retinal görüntü analizi, derin öğrenme tabanlı nesne tespiti ve görüntü sınıflandırma konularında çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Fen Bilimleri",
+          "sartlar": [
+            "Doçentliğini Bilgisayar Bilimleri ve Mühendisliği bilim alanında almış olmak.",
+            "Retinal görüntü analizi, derin öğrenme tabanlı nesne tespiti ve görüntü sınıflandırma konularında çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Fen Fakültesi Fizik Bölümü Nükleer Fizik Anabilim Dalı",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentliğini Fizik bilim alanında almış olmak. Nötron ve gama radyasyonu için zırhlama malzemesi üretimi ve uzay uygulamalarına yönelik radyasyon etkileri ve radyasyon testleri konularında çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Fen Bilimleri",
+          "sartlar": [
+            "Doçentliğini Fizik bilim alanında almış olmak.",
+            "Nötron ve gama radyasyonu için zırhlama malzemesi üretimi ve uzay uygulamalarına yönelik radyasyon etkileri ve radyasyon testleri konularında çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Fen Fakültesi Moleküler Biyoloji ve Genetik Bölümü Gen Mühendisliği Anabilim Dalı",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentliğini Biyoloji bilim alanında almış olmak. Bitkilerde gen ekspresyonu ve sekonder metabolit biyosentezi ile mikrobiyal genetik ve moleküler klonlama konularında çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Fen Bilimleri",
+          "sartlar": [
+            "Doçentliğini Biyoloji bilim alanında almış olmak.",
+            "Bitkilerde gen ekspresyonu ve sekonder metabolit biyosentezi ile mikrobiyal genetik ve moleküler klonlama konularında çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Fen Fakültesi Yazılım Geliştirme Bölümü Yazılım Geliştirme Anabilim Dalı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Bilgisayar ve Öğretim Teknolojileri Eğitimi alanında doktora yapmış olmak. Üretken yapay zekâ alanında ulusal düzeyde, kodlama ve robotik alanlarında ise uluslararası düzeyde bilimsel araştırma projelerinde yürütücü olarak görev almış olmak ve söz konusu alanlarda bilimsel yayınlar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Bilgisayar ve Öğretim Teknolojileri Eğitimi alanında doktora yapmış olmak.",
+            "Üretken yapay zekâ alanında ulusal düzeyde, kodlama ve robotik alanlarında ise uluslararası düzeyde bilimsel araştırma projelerinde yürütücü olarak görev almış olmak ve söz konusu alanlarda bilimsel yayınlar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik Fakültesi Elektrik-Elektronik Mühendisliği Bölümü Kontrol ve Kumanda Sistemleri Anabilim Dalı",
+          "department": "",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Doçentliğini Elektrik-Elektronik Mühendisliği bilim alanında almış olmak. Öğrenme tabanlı kontrol ve siber-fiziksel sistem güvenliği konularında çalışmalar yapmış olmak. Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik’te belirtilen İngilizce ders verme yeterliliğine sahip olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": 1,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Doçentliğini Elektrik-Elektronik Mühendisliği bilim alanında almış olmak.",
+            "Öğrenme tabanlı kontrol ve siber-fiziksel sistem güvenliği konularında çalışmalar yapmış olmak.",
+            "Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik’te belirtilen İngilizce ders verme yeterliliğine sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik Fakültesi Harita Mühendisliği Bölümü Uzaktan Algılama Anabilim Dalı",
+          "department": "",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Doçentliğini Harita Mühendisliği bilim alanında almış olmak. Görüntü füzyonu konusunda çalışmalar yapmış olmak. Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik’te belirtilen İngilizce ders verme yeterliliğine sahip olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": 1,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Doçentliğini Harita Mühendisliği bilim alanında almış olmak.",
+            "Görüntü füzyonu konusunda çalışmalar yapmış olmak.",
+            "Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik’te belirtilen İngilizce ders verme yeterliliğine sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik Fakültesi Jeofizik Mühendisliği Bölümü Uygulamalı Jeofizik Anabilim Dalı",
+          "department": "",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Doçentliğini Yer Bilimleri ve Mühendisliği bilim alanında almış olmak. Sığ sismik ve ultrasonik ölçümler konularında çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Doçentliğini Yer Bilimleri ve Mühendisliği bilim alanında almış olmak.",
+            "Sığ sismik ve ultrasonik ölçümler konularında çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik Fakültesi Bilgisayar Mühendisliği Bölümü Siber Güvenlik Anabilim Dalı",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentliğini Bilgisayar Bilimleri ve Mühendisliği bilim alanında almış olmak. Çoklu ortam güvenliği konularında çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Doçentliğini Bilgisayar Bilimleri ve Mühendisliği bilim alanında almış olmak.",
+            "Çoklu ortam güvenliği konularında çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik Fakültesi Bilgisayar Mühendisliği Bölümü Siber Güvenlik Anabilim Dalı",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentliğini Bilgisayar Bilimleri ve Mühendisliği bilim alanında almış olmak. Medikal görüntü güvenliği ve ses güvenliği konularında çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Doçentliğini Bilgisayar Bilimleri ve Mühendisliği bilim alanında almış olmak.",
+            "Medikal görüntü güvenliği ve ses güvenliği konularında çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik Fakültesi Elektrik-Elektronik Mühendisliği Bölümü Elektronik Anabilim Dalı",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentliğini Elektrik-Elektronik ve Haberleşme Mühendisliği bilim alanında almış olmak. Antenler ve sensör teknolojileri konularında çalışmalar yapmış olmak. Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik’te belirtilen İngilizce ders verme yeterliliğine sahip olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": 1,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Doçentliğini Elektrik-Elektronik ve Haberleşme Mühendisliği bilim alanında almış olmak.",
+            "Antenler ve sensör teknolojileri konularında çalışmalar yapmış olmak.",
+            "Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik’te belirtilen İngilizce ders verme yeterliliğine sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik Fakültesi Elektrik-Elektronik Mühendisliği Bölümü Kontrol ve Kumanda Sistemleri Anabilim Dalı",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentliğini Elektrik-Elektronik ve Haberleşme Mühendisliği bilim alanında almış olmak. Aeroponik sistemlerin kontrolü konularında çalışmalar yapmış olmak. Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik’te belirtilen İngilizce ders verme yeterliliğine sahip olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": 1,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Doçentliğini Elektrik-Elektronik ve Haberleşme Mühendisliği bilim alanında almış olmak.",
+            "Aeroponik sistemlerin kontrolü konularında çalışmalar yapmış olmak.",
+            "Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik’te belirtilen İngilizce ders verme yeterliliğine sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik Fakültesi İnşaat Mühendisliği Bölümü Hidrolik Anabilim Dalı",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentliğini İnşaat Mühendisliği bilim alanında almış olmak. Hidromekanik ve su kaynakları konularında çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Doçentliğini İnşaat Mühendisliği bilim alanında almış olmak.",
+            "Hidromekanik ve su kaynakları konularında çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik Fakültesi Harita Mühendisliği Bölümü Kartografya Anabilim Dalı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Harita Mühendisliği Bölümü lisans mezunu olup ilgili alanda doktora yapmış olmak. 3B kent modellerinde doğrulama konularında çalışmalar yapmış olmak. Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik’te belirtilen İngilizce ders verme yeterliliğine sahip olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": 1,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Harita Mühendisliği Bölümü lisans mezunu olup ilgili alanda doktora yapmış olmak. 3B kent modellerinde doğrulama konularında çalışmalar yapmış olmak.",
+            "Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik’te belirtilen İngilizce ders verme yeterliliğine sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik Fakültesi İnşaat Mühendisliği Bölümü Mekanik Anabilim Dalı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "İnşaat Mühendisliği Bölümü lisans mezunu olup ilgili alanda doktora yapmış olmak. Tabakalı kompozit yapılarda hasar tespiti konularında çalışmalar yapmış olmak. Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik’te belirtilen İngilizce ders verme yeterliliğine sahip olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": 1,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "İnşaat Mühendisliği Bölümü lisans mezunu olup ilgili alanda doktora yapmış olmak.",
+            "Tabakalı kompozit yapılarda hasar tespiti konularında çalışmalar yapmış olmak.",
+            "Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik’te belirtilen İngilizce ders verme yeterliliğine sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik Fakültesi Yazılım Mühendisliği Bölümü Yazılım Mühendisliği Anabilim Dalı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Yazılım Mühendisliği, Bilgisayar Mühendisliği veya Elektrik-Elektronik Mühendisliği Bölümü lisans mezunu olup, bu alanlardan birinde doktora yapmış olmak. Gömülü sistem tasarımı ve iletişimde kanal uyumlu veri hızı optimizasyonu konularında çalışmalar yapmış olmak. Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik’te belirtilen İngilizce ders verme yeterliliğine sahip olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": 1,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Yazılım Mühendisliği, Bilgisayar Mühendisliği veya Elektrik-Elektronik Mühendisliği Bölümü lisans mezunu olup, bu alanlardan birinde doktora yapmış olmak.",
+            "Gömülü sistem tasarımı ve iletişimde kanal uyumlu veri hızı optimizasyonu konularında çalışmalar yapmış olmak.",
+            "Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik’te belirtilen İngilizce ders verme yeterliliğine sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sağlık Bilimleri Fakültesi Hemşirelik Bölümü Çocuk Sağlığı ve Hastalıkları Hemşireliği Anabilim Dalı",
+          "department": "",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Doçentliğini Çocuk Sağlığı ve Hastalıkları Hemşireliği bilim alanında almış olmak. Terapötik oyun, pediatrik ağrı yönetimi, yenidoğan bakımı ve ebeveyn-bebek bağlanması konularında çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Doçentliğini Çocuk Sağlığı ve Hastalıkları Hemşireliği bilim alanında almış olmak.",
+            "Terapötik oyun, pediatrik ağrı yönetimi, yenidoğan bakımı ve ebeveyn-bebek bağlanması konularında çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sağlık Bilimleri Fakültesi Fizyoterapi ve Rehabilitasyon Bölümü Fizyoterapi ve Rehabilitasyon Anabilim Dalı",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentliğini Fizyoterapi ve Rehabilitasyon bilim alanında almış olmak. Riskli bebeklerde erken müdahalenin etkinliği ve çocuklarda denge koordinasyon değerlendirmesi konularında çalışma yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Doçentliğini Fizyoterapi ve Rehabilitasyon bilim alanında almış olmak.",
+            "Riskli bebeklerde erken müdahalenin etkinliği ve çocuklarda denge koordinasyon değerlendirmesi konularında çalışma yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sağlık Bilimleri Fakültesi Hemşirelik Bölümü İç Hastalıkları Hemşireliği Anabilim Dalı",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentliğini Dahili Hastalıklar Hemşireliği bilim alanında almış olmak. Düşme ve egzersiz konularında çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Doçentliğini Dahili Hastalıklar Hemşireliği bilim alanında almış olmak.",
+            "Düşme ve egzersiz konularında çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sağlık Bilimleri Fakültesi Hemşirelik Bölümü Halk Sağlığı Hemşireliği Anabilim Dalı",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentliğini Halk Sağlığı Hemşireliği bilim alanında almış olmak. Kanserden korunmada toplum temelli sağlık eğitimi, afetlerde bireysel dayanıklılık ve kültürlerarası hemşirelik konularında çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Doçentliğini Halk Sağlığı Hemşireliği bilim alanında almış olmak.",
+            "Kanserden korunmada toplum temelli sağlık eğitimi, afetlerde bireysel dayanıklılık ve kültürlerarası hemşirelik konularında çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sağlık Bilimleri Fakültesi Ebelik Bölümü Ebelik Anabilim Dalı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Ebelik alanında doktora yapmış olmak. Travmatik doğum, annelik rolü, gebelikte psikolojik sağlık konularında çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Ebelik alanında doktora yapmış olmak.",
+            "Travmatik doğum, annelik rolü, gebelikte psikolojik sağlık konularında çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sürmene Deniz Bilimleri Fakültesi Deniz Ulaştırma İşletme Mühendisliği Bölümü Deniz Ulaştırma ve İşletmesi Anabilim Dalı",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentliğini Deniz ve Gemi Mühendisliği bilim alanında almış olmak. Denizcilikte emniyet kültürü konusunda çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Doçentliğini Deniz ve Gemi Mühendisliği bilim alanında almış olmak.",
+            "Denizcilikte emniyet kültürü konusunda çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sürmene Deniz Bilimleri Fakültesi Deniz Ulaştırma İşletme Mühendisliği Bölümü Deniz Ulaştırma ve İşletmesi Anabilim Dalı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Deniz Ulaştırma İşletme Mühendisliği alanında doktora yapmış olmak. Deniz kazaları konularında çalışmalar yapmış ve Uzakyol Kaptanı Yeterliğine sahip olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Deniz Ulaştırma İşletme Mühendisliği alanında doktora yapmış olmak.",
+            "Deniz kazaları konularında çalışmalar yapmış ve Uzakyol Kaptanı Yeterliğine sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sürmene Deniz Bilimleri Fakültesi Deniz Ulaştırma İşletme Mühendisliği Bölümü Seyir ve Denizde Güvenlik Anabilim Dalı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Elektrik ve Elektronik Alanında doktora yapmış olmak. Deniz haberleşmesi konusunda çalışmalar yapmış. Denizci Eğitimci belgesine sahip olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Elektrik ve Elektronik Alanında doktora yapmış olmak.",
+            "Deniz haberleşmesi konusunda çalışmalar yapmış.",
+            "Denizci Eğitimci belgesine sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Of Teknoloji Fakültesi Yazılım Mühendisliği Bölümü Yazılım Mühendisliği Anabilim Dalı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Yapay Zeka ve Veri Mühendisliği bölümlerinden birinden lisans mezunu olup bu alanlardan birinde doktora yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Yapay Zeka ve Veri Mühendisliği bölümlerinden birinden lisans mezunu olup bu alanlardan birinde doktora yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Of Teknoloji Fakültesi Yazılım Mühendisliği Bölümü Yazılım Mühendisliği Anabilim Dalı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Yapay Zekâ ve Veri Mühendisliği bölümlerinden birinden lisans mezunu olup bu alanlardan birinde doktora yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Yapay Zekâ ve Veri Mühendisliği bölümlerinden birinden lisans mezunu olup bu alanlardan birinde doktora yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Of Teknoloji Fakültesi Yazılım Mühendisliği Bölümü Yazılım Mühendisliği Anabilim Dalı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Yapay Zekâ ve Veri Mühendisliği bölümlerinden birinden lisans mezunu olup bu alanlardan birinde doktora yapmış olmak. Makine öğrenmesi ve görüntü işleme konularında çalışma yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Yapay Zekâ ve Veri Mühendisliği bölümlerinden birinden lisans mezunu olup bu alanlardan birinde doktora yapmış olmak.",
+            "Makine öğrenmesi ve görüntü işleme konularında çalışma yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Trabzon Meslek Yüksekokulu Elektrik ve Enerji Bölümü Elektrik Programı",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Elektrik-Elektronik Mühendisliği lisans bölümü mezunu olup, ilgili alanda doktora yapmış olmak. Güç sistemlerinde talep tarafı yönetimi konusunda çalışma yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 65,
+          "foreignLanguageExam": "YDS",
+          "derece": 1,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Elektrik-Elektronik Mühendisliği lisans bölümü mezunu olup, ilgili alanda doktora yapmış olmak.",
+            "Güç sistemlerinde talep tarafı yönetimi konusunda çalışma yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Karadeniz Teknik Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin çeşitli birimlerine 2547 sayılı kanunun ilgili maddeleri uyarınca öğretim üyesi alınacaktır. Başvuracak adayların, 657 sayılı kanunun 48. maddesindeki genel şartları ve \"Karadeniz Teknik Üniversitesi Öğretim Üyeli",
+      "applicationDocuments": []
+    },
     {
       "university": "UŞAK ÜNİVERSİTESİ",
       "city": "Uşak",
