@@ -1,7 +1,43 @@
 {
-  "lastUpdated": "2026-12-08T06:56:28.767704+00:00",
+  "lastUpdated": "2026-12-08T20:01:19.953102+00:00",
   "source": "ilan.gov.tr",
   "ads": [
+    {
+      "university": "YEDİTEPE ÜNİVERSİTESİ",
+      "city": "İstanbul",
+      "uniType": "Vakıf",
+      "url": "https://www.ilan.gov.tr/ilan/2317830/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-yeditepe-universitesi-rektorlugu-",
+      "ilanNo": "YOK853794",
+      "publishDate": "2026-12-07T21:00:01+00:00",
+      "deadline": "2026-12-21T23:59:00+00:00",
+      "detectedTitles": [
+        "ARAŞTIRMA GÖREVLİSİ"
+      ],
+      "positions": [
+        {
+          "faculty": "İnsan ve Toplum Bilimleri Fakültesi",
+          "department": "Psikoloji Bölümü",
+          "title": "ARAŞTIRMA GÖREVLİSİ",
+          "count": 2,
+          "requirements": "Psikoloji lisans mezunu olmak, Psikoloji, Endüstri ve Örgüt Psikolojisi, Bilişsel Psikoloji, Sosyal Psikoloji, Gelişim Psikolojisi, Deneysel Psikoloji, Klinik Psikoloji, Aile Psikolojisi, Sağlık Psikolojisi, Adli Psikoloji alanlarından ve/ya Psikolojinin diğer alt alanlarından birinde tezli yüksek lisans veya doktora yapıyor olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Psikoloji lisans mezunu olmak, Psikoloji, Endüstri ve Örgüt Psikolojisi, Bilişsel Psikoloji, Sosyal Psikoloji, Gelişim Psikolojisi, Deneysel Psikoloji, Klinik Psikoloji, Aile Psikolojisi, Sağlık Psikolojisi, Adli Psikoloji alanlarından ve/ya Psikolojinin diğer alt alanlarından birinde tezli yüksek lisans veya doktora yapıyor olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Yeditepe Üniversitesi Rektörlüğünden: DÜZELTME İLANI 07.12.2026 tarihli 33453 sayılı Resmî Gazete'de aslına uygun olarak yayımlanan Üniversitemiz Araştırma Görevlisi alım ilanımızda, aşağıda belirtilen İnsan ve Toplum Bilimleri Fakültesi Psikoloji Bölümü Araştırma Görevlisi ilanı aşağıdaki şekliyle ",
+      "applicationDocuments": []
+    },
     {
       "university": "PİRİ REİS ÜNİVERSİTESİ",
       "city": "İstanbul",
