@@ -1,7 +1,418 @@
 {
-  "lastUpdated": "2026-12-14T09:15:56.847780+00:00",
+  "lastUpdated": "2026-12-15T07:03:48.795477+00:00",
   "source": "ilan.gov.tr",
   "ads": [
+    {
+      "university": "İSTANBUL TOPKAPI ÜNİVERSİTESİ",
+      "city": "İstanbul",
+      "uniType": "Vakıf",
+      "url": "https://www.ilan.gov.tr/ilan/2326076/kamu-akademik-personel-akademik-personel-alimlari-istanbul-topkapi-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+      "ilanNo": "YOK853828",
+      "publishDate": "2026-12-14T21:00:01+00:00",
+      "deadline": "2026-12-29T23:59:00+00:00",
+      "detectedTitles": [
+        "ARAŞTIRMA GÖREVLİSİ"
+      ],
+      "positions": [
+        {
+          "faculty": "Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+          "department": "Dijital Oyun Tasarımı",
+          "title": "ARAŞTIRMA GÖREVLİSİ",
+          "count": 1,
+          "requirements": "“Dijital Oyun Tasarımı”, “Oyun Tasarımı”, “Grafik Tasarımı”, “Grafik Tasarım”, “Görsel İletişim Tasarımı”, “Çizgi Film ve Animasyon”, “Bilgisayar Mühendisliği”, “Yazılım Mühendisliği” bölümlerinin birinden lisans mezunu olup, alanında tezli yüksek lisans veya doktora yapıyor olmak.",
+          "alesRequired": true,
+          "alesScore": 70,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "“Dijital Oyun Tasarımı”, “Oyun Tasarımı”, “Grafik Tasarımı”, “Grafik Tasarım”, “Görsel İletişim Tasarımı”, “Çizgi Film ve Animasyon”, “Bilgisayar Mühendisliği”, “Yazılım Mühendisliği” bölümlerinin birinden lisans mezunu olup, alanında tezli yüksek lisans veya doktora yapıyor olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+          "department": "Tekstil ve Moda Tasarımı",
+          "title": "ARAŞTIRMA GÖREVLİSİ",
+          "count": 1,
+          "requirements": "“Tekstil ve Moda Tasarımı” bölümü lisans mezunu olup, alanında tezli yüksek lisans veya doktora yapıyor olmak.",
+          "alesRequired": true,
+          "alesScore": 70,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "“Tekstil ve Moda Tasarımı” bölümü lisans mezunu olup, alanında tezli yüksek lisans veya doktora yapıyor olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "İktisadi, İdari ve Sosyal Bilimler Fakültesi",
+          "department": "Ekonomi (İngilizce)",
+          "title": "ARAŞTIRMA GÖREVLİSİ",
+          "count": 1,
+          "requirements": "“Ekonomi” bölümü lisans mezunu olup, alanında tezli yüksek lisans veya doktora yapıyor olmak.",
+          "alesRequired": true,
+          "alesScore": 70,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "“Ekonomi” bölümü lisans mezunu olup, alanında tezli yüksek lisans veya doktora yapıyor olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "İstanbul Topkapı Üniversitesi Rektörlüğünden: ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile 09/11/2018 tarih ve 30590 sayılı Resmî Gazete’de yayımlanan “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak ",
+      "applicationDocuments": []
+    },
+    {
+      "university": "İSTANBUL TOPKAPI ÜNİVERSİTESİ",
+      "city": "İstanbul",
+      "uniType": "Vakıf",
+      "url": "https://www.ilan.gov.tr/ilan/2326072/kamu-akademik-personel-akademik-personel-alimlari-istanbul-topkapi-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+      "ilanNo": "YOK853827",
+      "publishDate": "2026-12-14T21:00:01+00:00",
+      "deadline": "2026-12-29T23:59:00+00:00",
+      "detectedTitles": [
+        "DR. ÖĞR. ÜYESİ",
+        "PROFESÖR",
+        "DOÇENT"
+      ],
+      "positions": [
+        {
+          "faculty": "Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+          "department": "Gastronomi ve Mutfak Sanatları",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "“Gastronomi ve Mutfak Sanatları” alanında doktorasını almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "“Gastronomi ve Mutfak Sanatları” alanında doktorasını almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "İktisadi, İdari ve Sosyal Bilimler Fakültesi",
+          "department": "İşletme (İngilizce)",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Doçentliğini “Yönetim ve Organizasyon” alanında almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Doçentliğini “Yönetim ve Organizasyon” alanında almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "İktisadi, İdari ve Sosyal Bilimler Fakültesi",
+          "department": "Veri Bilimi ve Analitiği",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 2,
+          "requirements": "“İstatistik”, “Veri Bilimi ve Analitiği”, “Bilgisayar Bilimleri” veya “Sayısal Yöntemler” alanlarının birinden doktorasını tamamlamış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "“İstatistik”, “Veri Bilimi ve Analitiği”, “Bilgisayar Bilimleri” veya “Sayısal Yöntemler” alanlarının birinden doktorasını tamamlamış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "İnsan ve Toplum Bilimleri",
+          "department": "Psikoloji (İngilizce)",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Doçentliğini “Klinik Psikoloji” alanında almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Doçentliğini “Klinik Psikoloji” alanında almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "İnsan ve Toplum Bilimleri",
+          "department": "İngilizce Mütercim ve Tercümanlık",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentliğini “Çeviribilim” alanında almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Filoloji",
+          "sartlar": [
+            "Doçentliğini “Çeviribilim” alanında almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+          "department": "Bilgi Güvenliği Teknolojisi",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 2,
+          "requirements": "Elektrik, Elektronik, Haberleşme, Bilgisayar Bilimleri, Bilgisayar Donanımı, Bilgisayar Yazılımı uzmanlık alanında doktorasını tamamlamış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Elektrik, Elektronik, Haberleşme, Bilgisayar Bilimleri, Bilgisayar Donanımı, Bilgisayar Yazılımı uzmanlık alanında doktorasını tamamlamış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+          "department": "Elektrik ve Elektronik Mühendisliği (İngilizce)",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Elektrik, Elektronik ve Haberleşme uzmanlık alanında doktorasını tamamlamış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Elektrik, Elektronik ve Haberleşme uzmanlık alanında doktorasını tamamlamış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+          "department": "Endüstri Mühendisliği",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "“Endüstri Mühendisliği” alanında doktorasını tamamlamış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "“Endüstri Mühendisliği” alanında doktorasını tamamlamış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+          "department": "Yapay Zeka ve Makine Öğrenmesi",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Elektrik, Elektronik, Haberleşme, Bilgisayar Bilimleri, Bilgisayar Donanımı, Bilgisayar Yazılımı uzmanlık alanında doktorasını tamamlamış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Elektrik, Elektronik, Haberleşme, Bilgisayar Bilimleri, Bilgisayar Donanımı, Bilgisayar Yazılımı uzmanlık alanında doktorasını tamamlamış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Plato Meslek Yüksekokulu",
+          "department": "Bilgisayar Teknolojisi",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "“Yönetim Bilişim Sistemleri” alanında doktorasını tamamlamış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [
+            "“Yönetim Bilişim Sistemleri” alanında doktorasını tamamlamış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "İstanbul Topkapı Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile \"Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği\" ve “İstanbul Topkapı Üniversitesi Akademik Atama ve Yükseltme Yönergesi",
+      "applicationDocuments": []
+    },
+    {
+      "university": "KAPADOKYA ÜNİVERSİTESİ",
+      "city": "Nevşehi̇r",
+      "uniType": "Vakıf",
+      "url": "https://www.ilan.gov.tr/ilan/2326071/kamu-akademik-personel-akademik-personel-alimlari-kapadokya-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+      "ilanNo": "YOK853826",
+      "publishDate": "2026-12-14T21:00:01+00:00",
+      "deadline": "2026-12-29T23:59:00+00:00",
+      "detectedTitles": [
+        "ARAŞTIRMA GÖREVLİSİ",
+        "ÖĞRETİM GÖREVLİSİ"
+      ],
+      "positions": [
+        {
+          "faculty": "Uygulamalı Bilimler Yüksekokulu",
+          "department": "Gastronomi ve Mutfak Sanatları",
+          "title": "ARAŞTIRMA GÖREVLİSİ",
+          "count": 1,
+          "requirements": "Gastronomi ve Mutfak Sanatları lisans mezunu olmak. Yüksek lisans yapmış olmak. En az 3 yıllık mutfak/aşçılık deneyimine sahip olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 50,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [
+            "Gastronomi ve Mutfak Sanatları lisans mezunu olmak.",
+            "Yüksek lisans yapmış olmak.",
+            "En az 3 yıllık mutfak/aşçılık deneyimine sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sağlık Bilimleri Yüksekokulu",
+          "department": "Hemşirelik",
+          "title": "ÖĞRETİM GÖREVLİSİ",
+          "count": 1,
+          "requirements": "Hemşirelik lisans mezunu olmak. Cerrahi Hastalıkları Hemşireliği yüksek lisans yapmış olmak. Bir yükseköğretim kurumunda en az 1 yıl ders vermiş olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 50,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Hemşirelik lisans mezunu olmak.",
+            "Cerrahi Hastalıkları Hemşireliği yüksek lisans yapmış olmak.",
+            "Bir yükseköğretim kurumunda en az 1 yıl ders vermiş olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Kapadokya Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ DIŞINDAKİ KADROLARA PERSONEL ALIM İLANI Üniversitemizin aşağıdaki tabloda belirtilen birimlerine, 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi",
+      "applicationDocuments": []
+    },
+    {
+      "university": "KAPADOKYA ÜNİVERSİTESİ",
+      "city": "Nevşehi̇r",
+      "uniType": "Vakıf",
+      "url": "https://www.ilan.gov.tr/ilan/2326069/kamu-akademik-personel-akademik-personel-alimlari-kapadokya-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+      "ilanNo": "YOK853825",
+      "publishDate": "2026-12-14T21:00:01+00:00",
+      "deadline": null,
+      "detectedTitles": [
+        "DR. ÖĞR. ÜYESİ"
+      ],
+      "positions": [
+        {
+          "faculty": "Bilgisayar ve Bilişim Teknolojileri Fakültesi",
+          "department": "Yazılım Geliştirme",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar Mühendisliği, Yönetim Bilişim Sistemleri, Elektrik Elektronik Mühendisliği, Bilgisayar Bilimleri, Bilgisayar ve Öğretim Teknolojileri, Bilgi Teknolojileri, Bilişim Sistemleri ve Teknolojileri veya Yapay Zekâ Mühendisliği alanlarından birinden lisans mezunu olmak ve ilgili alanlarda doktora derecesine sahip olmak ve ilgili alanda akademik çalışmaları bulunmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar Mühendisliği, Yönetim Bilişim Sistemleri, Elektrik Elektronik Mühendisliği, Bilgisayar Bilimleri, Bilgisayar ve Öğretim Teknolojileri, Bilgi Teknolojileri, Bilişim Sistemleri ve Teknolojileri veya Yapay Zekâ Mühendisliği alanlarından birinden lisans mezunu olmak ve ilgili alanlarda doktora derecesine sahip olmak ve ilgili alanda akademik çalışmaları bulunmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sağlık Bilimleri Yüksekokulu",
+          "department": "Hemşirelik",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Doktora derecesini Hemşirelik Esasları alanında almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Doktora derecesini Hemşirelik Esasları alanında almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Kapadokya Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin çeşitli bölümlerinde görev yapmak üzere 2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ile Vakıf Yüksek Öğretim Kurumları Yönetmeliği'nin ilgili maddeleri uyarınca aşağıda nitelikle",
+      "applicationDocuments": []
+    },
     {
       "university": "ŞIRNAK ÜNİVERSİTESİ",
       "city": "Şirnak",
