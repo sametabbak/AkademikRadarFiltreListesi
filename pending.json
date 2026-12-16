@@ -1,5 +1,415 @@
 {
-  "lastUpdated": "2026-12-15T20:33:27.835Z",
+  "lastUpdated": "2026-12-16T07:31:45.318035+00:00",
   "source": "ilan.gov.tr",
-  "ads": []
+  "ads": [
+    {
+      "university": "KOCAELİ SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ",
+      "city": "Kocaeli̇",
+      "uniType": "Vakıf",
+      "url": "https://www.ilan.gov.tr/ilan/2327530/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-kocaeli saglik ve teknoloji universitesi rektorlugunden-",
+      "ilanNo": "YOK853844",
+      "publishDate": "2026-12-15T21:00:01+00:00",
+      "deadline": null,
+      "detectedTitles": [
+        "DR. ÖĞR. ÜYESİ"
+      ],
+      "positions": [
+        {
+          "faculty": "Avrupa Meslek Yüksekokulu",
+          "department": "Tıbbi Dokümantasyon ve Sekreterlik Pr.",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Uzmanlığını Tıp alanından almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [
+            "Uzmanlığını Tıp alanından almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Avrupa Meslek Yüksekokulu",
+          "department": "Ameliyathane Hizmetleri Pr.",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Uzmanlığını Tıp alanından almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [
+            "Uzmanlığını Tıp alanından almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden DÜZELTME İLANI 10.12.2026 tarihli 33456 sayılı Resmî Gazete'de aslına uygun olarak yayımlanan Üniversitemiz Avrupa Meslek Yüksekokulu Tıbbi Dokümantasyon ve Sekreterlik Programı Profesör ve Ameliyathane Hizmetleri Programı Doktor Öğretim Üyesi ",
+      "applicationDocuments": []
+    },
+    {
+      "university": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
+      "city": "Balikesi̇r",
+      "uniType": "Devlet",
+      "url": "https://www.ilan.gov.tr/ilan/2327505/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-bandirma onyedi eylul universitesi rektorlugunden-",
+      "ilanNo": "YOK853843",
+      "publishDate": "2026-12-15T21:00:01+00:00",
+      "deadline": null,
+      "detectedTitles": [
+        "DR. ÖĞR. ÜYESİ"
+      ],
+      "positions": [
+        {
+          "faculty": "Spor Bilimleri Fakültesi Beden Eğitimi ve Spor Bölümü Beden Eğitimi ve Spor ABD",
+          "department": "",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Doktorasını Beden Eğitimi ve Spor Anabilim Dalında yapmış olmak. Beden Eğitimi ve Spor Alanında Lisans Programlarından mezun olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Spor Bilimleri",
+          "sartlar": [
+            "Doktorasını Beden Eğitimi ve Spor Anabilim Dalında yapmış olmak.",
+            "Beden Eğitimi ve Spor Alanında Lisans Programlarından mezun olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Bandırma Onyedi Eylül Üniversitesi Rektörlüğünden İPTAL İLANI 03.12.2026 tarihli ve 33449 sayılı Resmî Gazete’de yayımlanan ilanımızda aşağıda bilgileri bulunan Doktor Öğretim Üyesi kadrosu iptal edilmiştir. İlan Sıra Kadro Ünvanı Kadro Sayısı Birim-Bölüm-Anabilim Dalı(ABD)/Pr. İlan Şartı ÖÜ26.04.00",
+      "applicationDocuments": []
+    },
+    {
+      "university": "İSTANBUL RUMELİ ÜNİVERSİTESİ",
+      "city": "İstanbul",
+      "uniType": "Vakıf",
+      "url": "https://www.ilan.gov.tr/ilan/2327501/kamu-akademik-personel-akademik-personel-alimlari-istanbul rumeli universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+      "ilanNo": "YOK853842",
+      "publishDate": "2026-12-15T21:00:01+00:00",
+      "deadline": "2026-12-30T23:59:00+00:00",
+      "detectedTitles": [
+        "PROFESÖR"
+      ],
+      "positions": [
+        {
+          "faculty": "MÜHENDİSLİK ve DOĞA BİLİMLERİ FAKÜLTESİ",
+          "department": "BİLGİSAYAR MÜHENDİSLİĞİ",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği alanında Doktorasını ve Doçentliğini almış olmak. Doçentliğini aldıktan sonra Yükseköğretim kurumlarının Bilgisayar Mühendisliği Bölümlerinde en az beş yıl ders vermiş olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Bilgisayar Mühendisliği alanında Doktorasını ve Doçentliğini almış olmak.",
+            "Doçentliğini aldıktan sonra Yükseköğretim kurumlarının Bilgisayar Mühendisliği Bölümlerinde en az beş yıl ders vermiş olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "İstanbul Rumeli Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen Fakülte ve Yüksekokul Bölümlerine 2547 sayılı Yükseköğretim Kanunu “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği”nin ilgili maddelerine göre Öğretim Üyeleri alınacaktır. İstenilen Belgeler ",
+      "applicationDocuments": []
+    },
+    {
+      "university": "İHSAN DOĞRAMACI BİLKENT ÜNİVERSİTESİ",
+      "city": "Ankara",
+      "uniType": "Vakıf",
+      "url": "https://www.ilan.gov.tr/ilan/2327500/kamu-akademik-personel-akademik-personel-alimlari-ihsan dogramaci bilkent universitesi rektorlugunden-ogretim-gorevlisi-alim-ilani",
+      "ilanNo": "YOK853841",
+      "publishDate": "2026-12-15T21:00:01+00:00",
+      "deadline": "2026-12-30T23:59:00+00:00",
+      "detectedTitles": [
+        "ÖĞRETİM GÖREVLİSİ"
+      ],
+      "positions": [
+        {
+          "faculty": "İktisadi, İdari ve Sosyal Bilimler Fakültesi",
+          "department": "İktisat Bölümü",
+          "title": "ÖĞRETİM GÖREVLİSİ",
+          "count": 1,
+          "requirements": "İktisat    alanında    doktora    derecesine    sahip olmak.   Yükseköğretim   kurumlarında   lisans düzeyinde  ekonometri,  istatistik veya  iktisatta kullanılan      nicel      yöntemler      alanlarında İngilizce ders verme deneyimine sahip olmak. Uygulamalı iktisat ve ekonometrik veri analizi alanlarında akademik veya mesleki çalışmalar yapmış olmak.",
+          "alesRequired": true,
+          "alesScore": 70,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "İktisat    alanında    doktora    derecesine    sahip olmak.",
+            "Yükseköğretim   kurumlarında   lisans düzeyinde  ekonometri,  istatistik veya  iktisatta kullanılan      nicel      yöntemler      alanlarında İngilizce ders verme deneyimine sahip olmak.",
+            "Uygulamalı iktisat ve ekonometrik veri analizi alanlarında akademik veya mesleki çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "İhsan Doğramacı Bilkent Üniversitesi Rektörlüğünden ÖĞRETİM GÖREVLİSİ ALIM İLANI 2547 sayılı Yüksek Öğretim Kanununun 31. maddesine, 09 Kasım 2018 tarih ve 30590 sayılı Resmî Gazete’de yayınlanmış olan “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sına",
+      "applicationDocuments": []
+    },
+    {
+      "university": "ONDOKUZ MAYIS ÜNİVERSİTESİ",
+      "city": "Samsun",
+      "uniType": "Devlet",
+      "url": "https://www.ilan.gov.tr/ilan/2327468/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-ondokuz-mayis-universitesi-rektorlugu-",
+      "ilanNo": "YOK853840",
+      "publishDate": "2026-12-15T21:00:01+00:00",
+      "deadline": null,
+      "detectedTitles": [
+        "ÖĞRETİM GÖREVLİSİ"
+      ],
+      "positions": [
+        {
+          "faculty": "Samsun Meslek Yüksekokulu",
+          "department": "Seracılık",
+          "title": "ÖĞRETİM GÖREVLİSİ",
+          "count": 1,
+          "requirements": "Ziraat Fakültesi mezunu olup alanında tezli yüksek lisans yapmış olmak. Yükseköğretim kurumlarında en az iki yıl ders verme tecrübesine sahip olmak. (Samsun Bölge İdare Mahkemesi 1. İdari Dava Dairesinin 29.01.2026 tarih ve E:2025/617, K:2026/139 sayılı Kararı gereğince ilan edilmiştir.)",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [
+            "Ziraat Fakültesi mezunu olup alanında tezli yüksek lisans yapmış olmak. Yükseköğretim kurumlarında en az iki yıl ders verme tecrübesine sahip olmak. (Samsun Bölge İdare Mahkemesi.",
+            "İdari Dava Dairesinin 29.01.2026 tarih ve E:2025/617, K:2026/139 sayılı Kararı gereğince ilan edilmiştir.)."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Ondokuz Mayıs Üniversitesi Rektörlüğünden: İPTAL İLANI 06.05.2026 tarihli ve 33245 sayılı Resmî Gazete’de yayımlanan Öğretim Görevlisi ilanı Samsun 2. İdare Mahkemesinin 30.10.2026 tarih ve E:2026/635 K:2026/1354 sayılı Kararına istinaden iptal edilmiştir. İLAN NO ADET ÜNVAN BİRİM ABD/PROGRAM AÇIKLA",
+      "applicationDocuments": []
+    },
+    {
+      "university": "ÖMER HALİS DEMİR ÜN.DÖNER SERMAYE İŞLETME MÜDÜRLÜĞÜ",
+      "city": "Ni̇ğde",
+      "uniType": "Devlet",
+      "url": "https://www.ilan.gov.tr/ilan/2327467/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-nigde-omer-halisdemir-universitesi-rektorlugu-",
+      "ilanNo": "YOK853839",
+      "publishDate": "2026-12-15T21:00:01+00:00",
+      "deadline": null,
+      "detectedTitles": [
+        "DR. ÖĞR. ÜYESİ"
+      ],
+      "positions": [
+        {
+          "faculty": "ZÜBEYDE HANIM SAĞLIK BİLİMLERİ FAKÜLTESİ",
+          "department": "EBELİK",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Ebelik veya Doğum ve Kadın Hastalıkları Hemşireliği alanında Doktora yapmış olmak. Gebelik, Doğum ve Doğum Sonu Dönemde Kadın Sağlığı ile Bu Alanlara Yönelik Ölçme Aracı Geliştirme veya Uyarlama konularında çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Ebelik veya Doğum ve Kadın Hastalıkları Hemşireliği alanında Doktora yapmış olmak.",
+            "Gebelik, Doğum ve Doğum Sonu Dönemde Kadın Sağlığı ile Bu Alanlara Yönelik Ölçme Aracı Geliştirme veya Uyarlama konularında çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Niğde Ömer Halisdemir Üniversitesi Rektörlüğünden: İPTAL İLANI 18.09.2026 tarihli ve 33374 sayılı Resmî Gazete’de yayımlanan Zübeyde Hanım Sağlık Bilimleri Fakültesi, Ebelik Bölümü, Ebelik Anabilim Dalı Doktor Öğretim Üyesi kadro ilanı iptal edilmiştir. İLAN SIRA NO BİRİM BÖLÜM ANABİLİM/ ANASANAT DA",
+      "applicationDocuments": []
+    },
+    {
+      "university": "BOLU ABANT İZZET BAYSAL ÜNİVERSİTESİ",
+      "city": "Bolu",
+      "uniType": "Devlet",
+      "url": "https://www.ilan.gov.tr/ilan/2327465/kamu-akademik-personel-akademik-personel-alimlari-bolu-abant-izzet-baysal-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+      "ilanNo": "YOK853838",
+      "publishDate": "2026-12-15T21:00:01+00:00",
+      "deadline": "2026-12-30T23:59:00+00:00",
+      "detectedTitles": [
+        "PROFESÖR",
+        "DOÇENT",
+        "UZMAN"
+      ],
+      "positions": [
+        {
+          "faculty": "",
+          "department": "",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "",
+          "department": "",
+          "title": "UZMAN",
+          "count": 1,
+          "requirements": "",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Bolu Abant İzzet Baysal Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 2547 sayılı Kanun ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği’nin ilgili maddeleri ile Üniversitemiz Akademik Yükseltilme ve Atanma Yönergesi hükümleri uyarınca, 6",
+      "applicationDocuments": []
+    },
+    {
+      "university": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
+      "city": "İstanbul",
+      "uniType": "Devlet",
+      "url": "https://www.ilan.gov.tr/ilan/2327459/kamu-akademik-personel-akademik-personel-alimlari-turkiye-uluslararasi-islam-bilim-ve-teknoloji-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+      "ilanNo": "YOK853837",
+      "publishDate": "2026-12-15T21:00:01+00:00",
+      "deadline": null,
+      "detectedTitles": [
+        "ÖĞRETİM GÖREVLİSİ"
+      ],
+      "positions": [
+        {
+          "faculty": "Rektörlük Ortak Dersler Bölümü Ortak Dersler Anabilim Dalı",
+          "department": "Rektörlük Ortak Dersler Bölümü Ortak Dersler Anabilim Dalı",
+          "title": "ÖĞRETİM GÖREVLİSİ",
+          "count": 1,
+          "requirements": "-Bilgisayar Mühendisliği Lisans mezunu olmak. Tezli Yüksek Lisans yapmış olmak. -Yükseköğretim Kurulu tarafından geçerliliği kabul edilen İngilizce dil sınavından en az 85 puana sahip olmak. -Yükseköğretim Kurulu tarafından geçerliliği kabul edilen Arapça dil sınavından en az 70 puana sahip olmak.",
+          "alesRequired": true,
+          "alesScore": 70,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": 1,
+          "temelAlan": null,
+          "sartlar": [
+            "Bilgisayar Mühendisliği Lisans mezunu olmak.",
+            "Tezli Yüksek Lisans yapmış olmak. -Yükseköğretim Kurulu tarafından geçerliliği kabul edilen İngilizce dil sınavından en az 85 puana sahip olmak. -Yükseköğretim Kurulu tarafından geçerliliği kabul edilen Arapça dil sınavından en az 70 puana sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi Rektörlüğünden: ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda yazılı birimlerine; Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında",
+      "applicationDocuments": []
+    },
+    {
+      "university": "BOĞAZİÇİ ÜNİVERSİTESİ",
+      "city": "İstanbul",
+      "uniType": "Devlet",
+      "url": "https://www.ilan.gov.tr/ilan/2327458/kamu-akademik-personel-akademik-personel-alimlari-bogazici-universitesi-rektorlugu-ogretim-gorevlisi-alim-ilani",
+      "ilanNo": "YOK853836",
+      "publishDate": "2026-12-15T21:00:01+00:00",
+      "deadline": "2026-12-30T23:59:00+00:00",
+      "detectedTitles": [
+        "ÖĞRETİM GÖREVLİSİ"
+      ],
+      "positions": [
+        {
+          "faculty": "Rektörlük",
+          "department": "-",
+          "title": "ÖĞRETİM GÖREVLİSİ",
+          "count": 1,
+          "requirements": "En az tezli yüksek lisans mezunu olmak; belgelendirmek şartıyla, lisans eğitimi sonrası yükseköğretim kurumlarında en az 1 yıl uluslararası ilişkiler ofisinde çalışma tecrübesi olmak ve belgelendirmek şartıyla, ikinci yabancı dil olarak Fransızca, Almanca veya İspanyolca dillerinden birinde Yükseköğretim Kurulu Başkanlığı tarafından kabul edilen merkezi yabancı dil sınavından en az 85 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puana sahip olmak. (Öğretim Görevlisi, Uluslararası İlişkiler Genel Koordinatörlüğü’nde görevlendirilecektir.)",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": 6,
+          "temelAlan": null,
+          "sartlar": [
+            "En az tezli yüksek lisans mezunu olmak; belgelendirmek şartıyla, lisans eğitimi sonrası yükseköğretim kurumlarında en az 1 yıl uluslararası ilişkiler ofisinde çalışma tecrübesi olmak ve belgelendirmek şartıyla, ikinci yabancı dil olarak Fransızca, Almanca veya İspanyolca dillerinden birinde Yükseköğretim Kurulu Başkanlığı tarafından kabul edilen merkezi yabancı dil sınavından en az 85 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puana sahip olmak. (Öğretim Görevlisi, Uluslararası İlişkiler Genel Koordinatörlüğü’nde görevlendirilecektir.)."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Rektörlük",
+          "department": "-",
+          "title": "ÖĞRETİM GÖREVLİSİ",
+          "count": 1,
+          "requirements": "Fizik, Kimya, Biyoloji, Moleküler Biyoloji ve Genetik, Biyokimya veya Mühendislik alanlarından birinde en az tezli yüksek lisans derecesine sahip olmak. Aşağıda belirtilen analiz cihazlarından veya tekniklerinden en az birini lisansüstü tez çalışmasında ya da iş deneyiminde bizzat kullanmış olduğunu belgelendirmek (cihaz eğitim sertifikası, uzman kullanıcıdan alınacak ıslak imzalı bir yetkinlik belgesi vb.): (1) Malzeme ve kimyasal karakterizasyon: SEM/ESEM-EDS, XRD, XPS, AFM, NMR, GC-MS, LC-MS/MS, TGA, DSC; (2) Biyolojik analiz: akış sitometrisi, konfokal veya floresan mikroskopi, gerçek zamanlı PCR (qPCR), yeni nesil dizileme, HPLC/FPLC ile biyomolekül analizi veya saflaştırması. (Öğretim Görevlisi, İleri Teknolojiler AR-GE Merkez Laboratuvarı’nda görevlendirilecektir.)",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": 5,
+          "temelAlan": null,
+          "sartlar": [
+            "Fizik, Kimya, Biyoloji, Moleküler Biyoloji ve Genetik, Biyokimya veya Mühendislik alanlarından birinde en az tezli yüksek lisans derecesine sahip olmak. Aşağıda belirtilen analiz cihazlarından veya tekniklerinden en az birini lisansüstü tez çalışmasında ya da iş deneyiminde bizzat kullanmış olduğunu belgelendirmek (cihaz eğitim sertifikası, uzman kullanıcıdan alınacak ıslak imzalı bir yetkinlik belgesi vb.): (.",
+            "Malzeme ve kimyasal karakterizasyon: SEM/ESEM-EDS, XRD, XPS, AFM, NMR, GC-MS, LC-MS/MS, TGA, DSC; (.",
+            "Biyolojik analiz: akış sitometrisi, konfokal veya floresan mikroskopi, gerçek zamanlı PCR (qPCR), yeni nesil dizileme, HPLC/FPLC ile biyomolekül analizi veya saflaştırması. (Öğretim Görevlisi, İleri Teknolojiler AR-GE Merkez Laboratuvarı’nda görevlendirilecektir.)."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Boğaziçi Üniversitesi Rektörlüğünden: ÖĞRETİM GÖREVLİSİ ALIM İLANI Üniversitemize 2547 sayılı Yükseköğretim Kanunu, 657 sayılı Devlet Memurları Kanunu’nun 48. maddesinde belirtilen genel şartlar, 10/07/2018 tarih ve 30474 sayılı Resmî Gazete’de yayımlanan Genel Kadro ve Usulü Hakkında 2 Sayılı Cumhu",
+      "applicationDocuments": []
+    }
+  ]
 }
