@@ -1,7 +1,1166 @@
 {
-  "lastUpdated": "2026-12-16T07:31:45.318035+00:00",
+  "lastUpdated": "2026-12-17T14:52:31.819667+00:00",
   "source": "ilan.gov.tr",
   "ads": [
+    {
+      "university": "SAMSUN ÜNİVERSİTESİ",
+      "city": "Samsun",
+      "uniType": "Devlet",
+      "url": "https://www.ilan.gov.tr/ilan/2329463/kamu-akademik-personel-akademik-personel-alimlari-samsun-universitesi-ogretim-elemani-alim-ilani",
+      "ilanNo": "YOK853849",
+      "publishDate": "2026-12-16T21:00:01+00:00",
+      "deadline": "2026-12-31T23:59:00+00:00",
+      "detectedTitles": [
+        "ARAŞTIRMA GÖREVLİSİ"
+      ],
+      "positions": [
+        {
+          "faculty": "Mimarlık ve Tasarım Fakültesi",
+          "department": "Mimarlık",
+          "title": "ARAŞTIRMA GÖREVLİSİ",
+          "count": 1,
+          "requirements": "Mimarlık lisans mezunu olup Mimarlık alanında yüksek lisans yapıyor olmak.",
+          "alesRequired": true,
+          "alesScore": 70,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 50,
+          "foreignLanguageExam": null,
+          "derece": 6,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Mimarlık lisans mezunu olup Mimarlık alanında yüksek lisans yapıyor olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mimarlık ve Tasarım Fakültesi",
+          "department": "Mimarlık",
+          "title": "ARAŞTIRMA GÖREVLİSİ",
+          "count": 1,
+          "requirements": "Mimarlık lisans mezunu olup Mimarlık alanında yüksek lisans yapıyor olmak.",
+          "alesRequired": true,
+          "alesScore": 70,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 50,
+          "foreignLanguageExam": null,
+          "derece": 6,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Mimarlık lisans mezunu olup Mimarlık alanında yüksek lisans yapıyor olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Samsun Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemiz birimlerine 2547 sayılı Yükseköğretim Kanunu ve 657 sayılı Devlet Memurları Kanununun 48’inci maddesi Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İ",
+      "applicationDocuments": []
+    },
+    {
+      "university": "SAMSUN ÜNİVERSİTESİ",
+      "city": "Samsun",
+      "uniType": "Devlet",
+      "url": "https://www.ilan.gov.tr/ilan/2329458/kamu-akademik-personel-akademik-personel-alimlari-samsun-universitesi-ogretim-uyesi-alim-ilani",
+      "ilanNo": "YOK853848",
+      "publishDate": "2026-12-16T21:00:01+00:00",
+      "deadline": null,
+      "detectedTitles": [
+        "DR. ÖĞR. ÜYESİ",
+        "DOÇENT"
+      ],
+      "positions": [
+        {
+          "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+          "department": "Yapay Zeka ve Veri Mühendisliği",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği veya Yazılım Mühendisliği alanında doktora yapmış olup yazılım tanımlı ağlarda (SDN) dağıtık hizmet engelleme (DDoS) saldırılarının makine öğrenmesi ve derin öğrenme yöntemleriyle tespiti konularında SCI veya SCI-Expanded kapsamındaki dergilerde yayımlanmış çalışmaları olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": 2,
+          "temelAlan": null,
+          "sartlar": [
+            "Bilgisayar Mühendisliği veya Yazılım Mühendisliği alanında doktora yapmış olup yazılım tanımlı ağlarda (SDN) dağıtık hizmet engelleme (DDoS) saldırılarının makine öğrenmesi ve derin öğrenme yöntemleriyle tespiti konularında SCI veya SCI-Expanded kapsamındaki dergilerde yayımlanmış çalışmaları olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+          "department": "Yazılım Mühendisliği",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Hesaplamalı Bilimler alanında doktora yapmış olup nesnelerin İnterneti (IoT) ve siber-fiziksel sistemlerde güvenlik, risk ve zafiyet analizi ile saldırı yolu tespiti konularında SCI veya SCI-Expanded kapsamındaki dergilerde yayımlanmış çalışmaları olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": 2,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Hesaplamalı Bilimler alanında doktora yapmış olup nesnelerin İnterneti (IoT) ve siber-fiziksel sistemlerde güvenlik, risk ve zafiyet analizi ile saldırı yolu tespiti konularında SCI veya SCI-Expanded kapsamındaki dergilerde yayımlanmış çalışmaları olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Siyasal Bilgiler Fakültesi",
+          "department": "Uluslararası Ticaret ve İşletmecilik",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Doktora derecesini İşletme, Uluslararası Ticaret veya Uluslararası Ticaret ve İşletmecilik alanlarının birinden almış olup uluslararası ticaret ve işletmecilik konularında çalışmalar yapmış olmak. Ayrıca TÜBİTAK destekli bilimsel araştırma projesinde yürütücü olarak görev almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": 3,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Doktora derecesini İşletme, Uluslararası Ticaret veya Uluslararası Ticaret ve İşletmecilik alanlarının birinden almış olup uluslararası ticaret ve işletmecilik konularında çalışmalar yapmış olmak.",
+            "Ayrıca TÜBİTAK destekli bilimsel araştırma projesinde yürütücü olarak görev almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Tıp Fakültesi",
+          "department": "Cerrahi Tıp Bilimleri",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Üreter yaralanması ve aşırı aktif mesane konularında SCI ve SCI-Expended kapsamlı dergilerde yayınlanmış çalışmaları olmak. Ayrıca Avrupa Üroloji Kurulu tarafından verilen Fellow of the European Board of Urology (FEBU) ünvanına sahip olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Üreter yaralanması ve aşırı aktif mesane konularında SCI ve SCI-Expended kapsamlı dergilerde yayınlanmış çalışmaları olmak.",
+            "Ayrıca Avrupa Üroloji Kurulu tarafından verilen Fellow of the European Board of Urology (FEBU) ünvanına sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Tıp Fakültesi",
+          "department": "Dahili Tıp Bilimleri",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Doçentlik ünvanını Aile Hekimliği alanında almış olup evde sağlık hizmetleri ve palyatif bakım konularında SCI veya SCI-Expanded kapsamlı dergilerde yayımlanmış çalışmaları olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Doçentlik ünvanını Aile Hekimliği alanında almış olup evde sağlık hizmetleri ve palyatif bakım konularında SCI veya SCI-Expanded kapsamlı dergilerde yayımlanmış çalışmaları olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Tıp Fakültesi",
+          "department": "Dahili Tıp Bilimleri",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Aile Hekimliği alanında doçent ünvanı almış olup geleneksel ve tamamlayıcı tıp uygulamaları ve akılcı ilaç kullanımı konularında SCI veya SCI-Expanded kapsamındaki dergilerde yayımlanmış çalışmaları olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Aile Hekimliği alanında doçent ünvanı almış olup geleneksel ve tamamlayıcı tıp uygulamaları ve akılcı ilaç kullanımı konularında SCI veya SCI-Expanded kapsamındaki dergilerde yayımlanmış çalışmaları olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Tıp Fakültesi",
+          "department": "Dahili Tıp Bilimleri",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Pediyatrik Endokrinoloji yandal uzmanı olup çocukluk çağında hiperprolaktinemi ile prolaktinomaların tanı, izlem ve tedavisi konularında çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": 1,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Pediyatrik Endokrinoloji yandal uzmanı olup çocukluk çağında hiperprolaktinemi ile prolaktinomaların tanı, izlem ve tedavisi konularında çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Tıp Fakültesi",
+          "department": "Temel Tıp Bilimleri",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Tıp Tarihi ve Etik, Deontoloji veya Sağlık alanında doktora yapmış olup sağlıkta yapay zekâ, sağlık okuryazarlığı konularında SSCI veya SCI-Expanded dergilerde yayımlanmış çalışmaları olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": 4,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Tıp Tarihi ve Etik, Deontoloji veya Sağlık alanında doktora yapmış olup sağlıkta yapay zekâ, sağlık okuryazarlığı konularında SSCI veya SCI-Expanded dergilerde yayımlanmış çalışmaları olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Samsun Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemiz akademik birimlerine 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesi, 2547 sayılı Yükseköğretim Kanunu ve bu kanuna dayalı olarak çıkartılan ilgili Yönetmelik ile Samsun Üniversitesi Akademik Yükseltme ve Atama Ölçütler",
+      "applicationDocuments": []
+    },
+    {
+      "university": "İSTANBUL GELİŞİM ÜNİVERSİTESİ",
+      "city": "İstanbul",
+      "uniType": "Vakıf",
+      "url": "https://www.ilan.gov.tr/ilan/2329141/kamu-akademik-personel-akademik-personel-alimlari-istanbul-gelisim-universitesi-akademik-personel-alim-ilani",
+      "ilanNo": "YOK853847",
+      "publishDate": "2026-12-16T21:00:01+00:00",
+      "deadline": "2026-12-31T23:59:00+00:00",
+      "detectedTitles": [
+        "ÖĞRETİM GÖREVLİSİ"
+      ],
+      "positions": [
+        {
+          "faculty": "",
+          "department": "",
+          "title": "ÖĞRETİM GÖREVLİSİ",
+          "count": 2,
+          "requirements": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar Teknolojisi ve Bilişim Sistemleri ya da Bilgisayar ve Öğretim Teknolojileri Öğretmenliği bölümlerinin birinden lisans mezunu olup, ilgili alanlardan birinden tezli yüksek lisans yapmış olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar Teknolojisi ve Bilişim Sistemleri ya da Bilgisayar ve Öğretim Teknolojileri Öğretmenliği bölümlerinin birinden lisans mezunu olup, ilgili alanlardan birinden tezli yüksek lisans yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "",
+          "department": "",
+          "title": "ÖĞRETİM GÖREVLİSİ",
+          "count": 2,
+          "requirements": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar Teknolojisi ve Bilişim Sistemleri ya da Bilgisayar ve Öğretim Teknolojileri Öğretmenliği bölümlerinin birinden lisans mezunu olup, ilgili alanlardan birinden tezli yüksek lisans yapmış olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar Teknolojisi ve Bilişim Sistemleri ya da Bilgisayar ve Öğretim Teknolojileri Öğretmenliği bölümlerinin birinden lisans mezunu olup, ilgili alanlardan birinden tezli yüksek lisans yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "",
+          "department": "",
+          "title": "ÖĞRETİM GÖREVLİSİ",
+          "count": 1,
+          "requirements": "Elektrik Mühendisliği veya Elektrik-Elektronik Mühendisliği bölümlerinden birinden lisans mezunu olup, ilgili alanlardan birinden tezli yüksek lisans yapmış olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [
+            "Elektrik Mühendisliği veya Elektrik-Elektronik Mühendisliği bölümlerinden birinden lisans mezunu olup, ilgili alanlardan birinden tezli yüksek lisans yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "",
+          "department": "",
+          "title": "ÖĞRETİM GÖREVLİSİ",
+          "count": 1,
+          "requirements": "Mekatronik Mühendisliği, Makine Mühendisliği veya Kontrol ve Otomasyon Mühendisliği bölümlerinin birinden lisans mezunu olmak ve bu alanların birinde tezli yüksek lisans yapmış olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [
+            "Mekatronik Mühendisliği, Makine Mühendisliği veya Kontrol ve Otomasyon Mühendisliği bölümlerinin birinden lisans mezunu olmak ve bu alanların birinde tezli yüksek lisans yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "",
+          "department": "",
+          "title": "ÖĞRETİM GÖREVLİSİ",
+          "count": 1,
+          "requirements": "Havacılık Yönetimi, Havacılık İşletmeciliği veya Sivil Hava Ulaştırma İşletmeciliği bölümlerinin birinden lisans mezunu olup, alanında tezli yüksek lisans mezunu olmak ya da lisans mezuniyeti sonrası belgelendirmek kaydıyla alanında en az 2 yıllık deneyime sahip olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [
+            "Havacılık Yönetimi, Havacılık İşletmeciliği veya Sivil Hava Ulaştırma İşletmeciliği bölümlerinin birinden lisans mezunu olup, alanında tezli yüksek lisans mezunu olmak ya da lisans mezuniyeti sonrası belgelendirmek kaydıyla alanında en az 2 yıllık deneyime sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "",
+          "department": "",
+          "title": "ÖĞRETİM GÖREVLİSİ",
+          "count": 1,
+          "requirements": "Dijital Oyun Tasarımı, Çizgi Film ve Animasyon, Bilgisayar Mühendisliği veya Bilgisayar ve Öğretim Teknolojileri Öğretmenliği bölümlerinin birinden lisans mezunu olmak ve bu alanların birinde tezli yüksek lisans yapmış olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [
+            "Dijital Oyun Tasarımı, Çizgi Film ve Animasyon, Bilgisayar Mühendisliği veya Bilgisayar ve Öğretim Teknolojileri Öğretmenliği bölümlerinin birinden lisans mezunu olmak ve bu alanların birinde tezli yüksek lisans yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "",
+          "department": "",
+          "title": "ÖĞRETİM GÖREVLİSİ",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar Teknolojisi ve Bilişim Sistemleri, Yönetim Bilişim Sistemleri ya da Bilgisayar ve Öğretim Teknolojileri Öğretmenliği bölümlerinin birinden lisans mezunu olup, ilgili alanların birinden tezli yüksek lisans yapmış olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar Teknolojisi ve Bilişim Sistemleri, Yönetim Bilişim Sistemleri ya da Bilgisayar ve Öğretim Teknolojileri Öğretmenliği bölümlerinin birinden lisans mezunu olup, ilgili alanların birinden tezli yüksek lisans yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "İstanbul Gelişim Üniversitesi Rektörlüğünden AKADEMİK PERSONEL ALIM İLANI (ÖĞRETİM GÖREVLİSİ) Üniversitemiz, 2547 sayılı Kanun ve “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav İle Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmeliğin” i",
+      "applicationDocuments": []
+    },
+    {
+      "university": "İSTANBUL GELİŞİM ÜNİVERSİTESİ",
+      "city": "İstanbul",
+      "uniType": "Vakıf",
+      "url": "https://www.ilan.gov.tr/ilan/2329137/kamu-akademik-personel-akademik-personel-alimlari-istanbul-gelisim-universitesi-akademik-personel-alim-ilani",
+      "ilanNo": "YOK853846",
+      "publishDate": "2026-12-16T21:00:01+00:00",
+      "deadline": "2026-12-31T23:59:00+00:00",
+      "detectedTitles": [
+        "DOÇENT"
+      ],
+      "positions": [
+        {
+          "faculty": "UYGULAMALI BİLİMLER FAKÜLTESİ",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "ARANAN NİTELİK",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [
+            "ARANAN NİTELİK."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "MÜHENDİSLİK-MİMARLIK FAKÜLTESİ",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "ARANAN NİTELİK",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "ARANAN NİTELİK."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "İKTİSADİ, İDARİ VE SOSYAL BİLİMLER FAKÜLTESİ",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "ARANAN NİTELİK",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "ARANAN NİTELİK."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "SAĞLIK BİLİMLERİ FAKÜLTESİ",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "ARANAN NİTELİK",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "ARANAN NİTELİK."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "İstanbul Gelişim Üniversitesi Rektörlüğünden AKADEMİK PERSONEL ALIM İLANI (PROFESÖR, DOÇENT, DOKTOR ÖĞRETİM ÜYESİ) Üniversitemize; 2547 sayılı Yükseköğretim Kanunu \"Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği” ve “İstanbul Gelişim Üniversitesi Öğretim Üyeliğine Atama ve Yükseltilme Ölçütleri",
+      "applicationDocuments": []
+    },
+    {
+      "university": "BEYKOZ ÜNİVERSİTESİ",
+      "city": "İstanbul",
+      "uniType": "Vakıf",
+      "url": "https://www.ilan.gov.tr/ilan/2329035/kamu-akademik-personel-akademik-personel-alimlari-beykoz-universitesi-rektorlugu-akademik-personel-alim-ilani",
+      "ilanNo": "YOK853845",
+      "publishDate": "2026-12-16T21:00:01+00:00",
+      "deadline": "2026-12-31T23:59:00+00:00",
+      "detectedTitles": [
+        "PROFESÖR",
+        "DOÇENT",
+        "DR. ÖĞR. ÜYESİ",
+        "ÖĞRETİM GÖREVLİSİ"
+      ],
+      "positions": [
+        {
+          "faculty": "İşletme ve Yönetim Bilimleri Fakültesi",
+          "department": "Yönetim Bilişim Sistemleri (İngilizce)*",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilişim Sistemleri ve Teknolojileri, Teknoloji ve Bilgi Yönetimi, Veri Bilimi Analitiği, Yazılım Geliştirme, Yazılım Mühendisliği, Endüstri Mühendisliği, Veri Bilimi ve Analitiği, Sayısal Yöntemler, Yönetim Bilişim Sistemleri alanlarından birinden doçent unvanına sahip olmak. Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilişim Sistemleri ve Teknolojileri, Teknoloji ve Bilgi Yönetimi, Veri Bilimi Analitiği, Yazılım Geliştirme, Yazılım Mühendisliği, Endüstri Mühendisliği, Veri Bilimi ve Analitiği, Sayısal Yöntemler, Yönetim Bilişim Sistemleri alanlarından birinden doçent unvanına sahip olmak. Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "İşletme ve Yönetim Bilimleri Fakültesi",
+          "department": "Lojistik Yönetimi (İngilizce)*",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Lojistik Yönetimi, Ulaştırma ve Lojistik Yönetimi, Uluslararası Ticaret ve Lojistik Yönetimi, Lojistik ve Tedarik Zinciri Yönetimi, Tedarik Zinciri Yönetimi, Ulaştırma Yönetimi, Endüstri Mühendisliği veya Havacılık Yönetimi alanlarından birinde doktora derecesine sahip olmak veya doçent ünvanını bu alanlardan birinde almış olmak. Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Lojistik Yönetimi, Ulaştırma ve Lojistik Yönetimi, Uluslararası Ticaret ve Lojistik Yönetimi, Lojistik ve Tedarik Zinciri Yönetimi, Tedarik Zinciri Yönetimi, Ulaştırma Yönetimi, Endüstri Mühendisliği veya Havacılık Yönetimi alanlarından birinde doktora derecesine sahip olmak veya doçent ünvanını bu alanlardan birinde almış olmak. Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik ve Mimarlık Fakültesi",
+          "department": "Yapay Zekâ Mühendisliği (İngilizce)*",
+          "title": "PROFESÖR",
+          "count": 2,
+          "requirements": "Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Yapay Zekâ ve Veri Mühendisliği, Siber Güvenlik, Veri Bilimi, Yönetim Bilişim Sistemleri veya Uygulamalı Matematik ve Bilgisayar alanlarından birinde doçent unvanına sahip olmak ve yapay zekâ alanında çalışmalar yapmış olmak. Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Yapay Zekâ ve Veri Mühendisliği, Siber Güvenlik, Veri Bilimi, Yönetim Bilişim Sistemleri veya Uygulamalı Matematik ve Bilgisayar alanlarından birinde doçent unvanına sahip olmak ve yapay zekâ alanında çalışmalar yapmış olmak. Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik ve Mimarlık Fakültesi",
+          "department": "Bilgisayar Mühendisliği (İngilizce)*",
+          "title": "PROFESÖR / DOÇENT",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Yapay Zekâ ve Veri Mühendisliği, Siber Güvenlik, Veri Bilimi, Yönetim Bilişim Sistemleri veya Uygulamalı Matematik ve Bilgisayar alanlarından birinde doçent unvanına sahip olmak. Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Yapay Zekâ ve Veri Mühendisliği, Siber Güvenlik, Veri Bilimi, Yönetim Bilişim Sistemleri veya Uygulamalı Matematik ve Bilgisayar alanlarından birinde doçent unvanına sahip olmak. Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik ve Mimarlık Fakültesi",
+          "department": "Yazılım Mühendisliği",
+          "title": "PROFESÖR / DOÇENT",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Yapay Zekâ ve Veri Mühendisliği, Siber Güvenlik, Veri Bilimi, Yönetim Bilişim Sistemleri veya Uygulamalı Matematik ve Bilgisayar alanlarından birinde doçent unvanına sahip olmak. Tercihen Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Yapay Zekâ ve Veri Mühendisliği, Siber Güvenlik, Veri Bilimi, Yönetim Bilişim Sistemleri veya Uygulamalı Matematik ve Bilgisayar alanlarından birinde doçent unvanına sahip olmak. Tercihen Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sanat ve Tasarım Fakültesi",
+          "department": "Dijital Oyun Tasarımı",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Grafik Tasarım veya Görsel İletişim Tasarımı alanlarından birinden doçent unvanına sahip olmak. Unity ve/veya Unreal Engine Oyun Motorları, Oyun Geliştirme, 3D Modelleme, Hareketli Grafik ve Animasyon alanlarından birinden ileri seviyede uygulamalı çalışmalar yapmış olmak ve oyun kuramı üzerine çalışmalar yapmış olmak. Tercihen Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Güzel Sanatlar",
+          "sartlar": [
+            "Grafik Tasarım veya Görsel İletişim Tasarımı alanlarından birinden doçent unvanına sahip olmak. Unity ve/veya Unreal Engine Oyun Motorları, Oyun Geliştirme, 3D Modelleme, Hareketli Grafik ve Animasyon alanlarından birinden ileri seviyede uygulamalı çalışmalar yapmış olmak ve oyun kuramı üzerine çalışmalar yapmış olmak. Tercihen Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sanat ve Tasarım Fakültesi",
+          "department": "Çizgi Film ve Animasyon",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Görsel İletişim Tasarımı, Bilgisayar Bilimleri ve Mühendisliği alanlarında birinde doçent unvanına sahip olmak.3D modelleme, rigging ve animasyon, hareketli grafik, etkileşim tasarımı ve kullanıcı deneyimi, oyun anlatısı ve oyun çalışmaları, sanal/artırılmış/karma gerçeklik, oyunlaştırma ve ciddi oyunlar, yapay zekâ destekli tasarım ve üretim, oyun endüstrisi ve girişimciliği alanlarından en az birinde proje veya sanatsal/tasarımsal üretim deneyimine sahip olmak. Tercihen Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Güzel Sanatlar",
+          "sartlar": [
+            "Görsel İletişim Tasarımı, Bilgisayar Bilimleri ve Mühendisliği alanlarında birinde doçent unvanına sahip olmak.3D modelleme, rigging ve animasyon, hareketli grafik, etkileşim tasarımı ve kullanıcı deneyimi, oyun anlatısı ve oyun çalışmaları, sanal/artırılmış/karma gerçeklik, oyunlaştırma ve ciddi oyunlar, yapay zekâ destekli tasarım ve üretim, oyun endüstrisi ve girişimciliği alanlarından en az birinde proje veya sanatsal/tasarımsal üretim deneyimine sahip olmak. Tercihen Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sanat ve Tasarım Fakültesi",
+          "department": "Dijital Oyun Tasarımı",
+          "title": "PROFESÖR / DOÇENT",
+          "count": 1,
+          "requirements": "Grafik Tasarımı veya Görsel İletişim Tasarımı alanlarından birinde doçent unvanına sahip olmak. Tercihen Oyun Tasarımı ve Geliştirme, 3D Modelleme, Hareketli Grafik ve Animasyon alanlarından birinde uygulamalı çalışmalar yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Güzel Sanatlar",
+          "sartlar": [
+            "Grafik Tasarımı veya Görsel İletişim Tasarımı alanlarından birinde doçent unvanına sahip olmak.",
+            "Tercihen Oyun Tasarımı ve Geliştirme, 3D Modelleme, Hareketli Grafik ve Animasyon alanlarından birinde uygulamalı çalışmalar yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sosyal Bilimler Fakültesi",
+          "department": "Psikoloji",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Klinik Psikoloji, Öğrenme-Bilişsel-Biyo-Deneysel Psikoloji veya Uygulamalı Psikoloji alanlarından birinde doçent unvanına sahip olmak. Tercihen Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Klinik Psikoloji, Öğrenme-Bilişsel-Biyo-Deneysel Psikoloji veya Uygulamalı Psikoloji alanlarından birinde doçent unvanına sahip olmak. Tercihen Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sosyal Bilimler Fakültesi",
+          "department": "Psikoloji (İngilizce)*",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Klinik Psikoloji, Öğrenme-Bilişsel-Biyo-Deneysel Psikoloji veya Uygulamalı Psikoloji alanlarından birinde doçent unvanına sahip olmak. Yükseköğretim Kurulu tarafından eşdeğerliği kabul edilen yabancı dil sınavlarından İngilizce alanında en az 85 puan almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Klinik Psikoloji, Öğrenme-Bilişsel-Biyo-Deneysel Psikoloji veya Uygulamalı Psikoloji alanlarından birinde doçent unvanına sahip olmak.",
+            "Yükseköğretim Kurulu tarafından eşdeğerliği kabul edilen yabancı dil sınavlarından İngilizce alanında en az 85 puan almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sivil Havacılık Yüksekokulu",
+          "department": "Havacılık Yönetimi (İngilizce)*",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Uçak, Havacılık, Uzay Mühendisliği, Endüstri Mühendisliği, Lojistik Mühendisliği, Uluslararası Ticaret, Üretim Yönetimi, Yönetim ve Organizasyon alanlarından birinden doçent unvanına sahip olmak. Tercihen Havacılık alanında çalışmalar yapmış olmak. Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [
+            "Uçak, Havacılık, Uzay Mühendisliği, Endüstri Mühendisliği, Lojistik Mühendisliği, Uluslararası Ticaret, Üretim Yönetimi, Yönetim ve Organizasyon alanlarından birinden doçent unvanına sahip olmak. Tercihen Havacılık alanında çalışmalar yapmış olmak. Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "İşletme ve Yönetim Bilimleri Fakültesi",
+          "department": "Yönetim Bilişim Sistemleri (İngilizce)*",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilişim Sistemleri ve Teknolojileri, Teknoloji ve Bilgi Yönetimi, Veri Bilimi Analitiği, Yazılım Geliştirme, Yazılım Mühendisliği, Endüstri Mühendisliği, Veri Bilimi ve Analitiği, Sayısal Yöntemler, Yönetim Bilişim Sistemleri alanlarından birinden doçent unvanına sahip olmak. Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilişim Sistemleri ve Teknolojileri, Teknoloji ve Bilgi Yönetimi, Veri Bilimi Analitiği, Yazılım Geliştirme, Yazılım Mühendisliği, Endüstri Mühendisliği, Veri Bilimi ve Analitiği, Sayısal Yöntemler, Yönetim Bilişim Sistemleri alanlarından birinden doçent unvanına sahip olmak. Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "İşletme ve Yönetim Bilimleri Fakültesi",
+          "department": "Lojistik Yönetimi (İngilizce)*",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Lojistik Yönetimi, Ulaştırma ve Lojistik Yönetimi, Uluslararası Ticaret ve Lojistik Yönetimi, Lojistik ve Tedarik Zinciri Yönetimi, Tedarik Zinciri Yönetimi, Ulaştırma Yönetimi, Endüstri Mühendisliği veya Havacılık Yönetimi alanlarından birinde doktora derecesine sahip olmak veya doçent ünvanını bu alanlardan birinde almış olmak. Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Lojistik Yönetimi, Ulaştırma ve Lojistik Yönetimi, Uluslararası Ticaret ve Lojistik Yönetimi, Lojistik ve Tedarik Zinciri Yönetimi, Tedarik Zinciri Yönetimi, Ulaştırma Yönetimi, Endüstri Mühendisliği veya Havacılık Yönetimi alanlarından birinde doktora derecesine sahip olmak veya doçent ünvanını bu alanlardan birinde almış olmak. Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik ve Mimarlık Fakültesi",
+          "department": "Yapay Zekâ Mühendisliği (İngilizce)*",
+          "title": "DOÇENT",
+          "count": 2,
+          "requirements": "Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Yapay Zekâ ve Veri Mühendisliği, Siber Güvenlik, Veri Bilimi, Yönetim Bilişim Sistemleri veya Uygulamalı Matematik ve Bilgisayar alanlarından birinde doçent unvanına sahip olmak ve yapay zekâ alanında çalışmalar yapmış olmak. Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Yapay Zekâ ve Veri Mühendisliği, Siber Güvenlik, Veri Bilimi, Yönetim Bilişim Sistemleri veya Uygulamalı Matematik ve Bilgisayar alanlarından birinde doçent unvanına sahip olmak ve yapay zekâ alanında çalışmalar yapmış olmak. Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sanat ve Tasarım Fakültesi",
+          "department": "Dijital Oyun Tasarımı",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Grafik Tasarım veya Görsel İletişim Tasarımı alanlarından birinden doçent unvanına sahip olmak. Oyun Tasarımı ve Geliştirme, 3D Modelleme, Hareketli Grafik ve Animasyon alanlarında ileri seviye uygulamalı çalışmalar yapmış olmak. Tercihen oyun endüstrisiyle iş birliği yapmış veya yayımlanmış oyun/ürün geliştirme deneyimine sahip olmak ve Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Güzel Sanatlar",
+          "sartlar": [
+            "Grafik Tasarım veya Görsel İletişim Tasarımı alanlarından birinden doçent unvanına sahip olmak. Oyun Tasarımı ve Geliştirme, 3D Modelleme, Hareketli Grafik ve Animasyon alanlarında ileri seviye uygulamalı çalışmalar yapmış olmak. Tercihen oyun endüstrisiyle iş birliği yapmış veya yayımlanmış oyun/ürün geliştirme deneyimine sahip olmak ve Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sanat ve Tasarım Fakültesi",
+          "department": "Çizgi Film ve Animasyon",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Görsel İletişim Tasarımı, Bilgisayar Bilimleri ve Mühendisliği alanlarından birinde doçent unvanına sahip olmak.3D modelleme, rigging ve animasyon, hareketli grafik, etkileşim tasarımı ve kullanıcı deneyimi, oyun anlatısı ve oyun çalışmaları, sanal/artırılmış/karma gerçeklik, oyunlaştırma ve ciddi oyunlar, yapay zekâ destekli tasarım ve üretim, oyun endüstrisi ve girişimciliği alanlarından en az birinde proje veya sanatsal/tasarımsal üretim deneyimine sahip olmak. Tercihen Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Güzel Sanatlar",
+          "sartlar": [
+            "Görsel İletişim Tasarımı, Bilgisayar Bilimleri ve Mühendisliği alanlarından birinde doçent unvanına sahip olmak.3D modelleme, rigging ve animasyon, hareketli grafik, etkileşim tasarımı ve kullanıcı deneyimi, oyun anlatısı ve oyun çalışmaları, sanal/artırılmış/karma gerçeklik, oyunlaştırma ve ciddi oyunlar, yapay zekâ destekli tasarım ve üretim, oyun endüstrisi ve girişimciliği alanlarından en az birinde proje veya sanatsal/tasarımsal üretim deneyimine sahip olmak. Tercihen Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sosyal Bilimler Fakültesi",
+          "department": "Psikoloji",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Psikoloji alanında lisans derecesine sahip olmak. Klinik Psikoloji, Öğrenme-Bilişsel-Biyo-Deneysel Psikoloji, Sinirbilim veya Uygulamalı Psikoloji alanlarından birinde doçent unvanına sahip olmak. Tercihen Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Psikoloji alanında lisans derecesine sahip olmak. Klinik Psikoloji, Öğrenme-Bilişsel-Biyo-Deneysel Psikoloji, Sinirbilim veya Uygulamalı Psikoloji alanlarından birinde doçent unvanına sahip olmak. Tercihen Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sosyal Bilimler Fakültesi",
+          "department": "Psikoloji (İngilizce)*",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Psikoloji alanında lisans derecesine sahip olmak. Klinik Psikoloji, Öğrenme-Bilişsel-Biyo-Deneysel Psikoloji, Sinirbilim veya Uygulamalı Psikoloji alanlarından birinde doçent unvanına sahip olmak. Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Psikoloji alanında lisans derecesine sahip olmak. Klinik Psikoloji, Öğrenme-Bilişsel-Biyo-Deneysel Psikoloji, Sinirbilim veya Uygulamalı Psikoloji alanlarından birinde doçent unvanına sahip olmak. Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sivil Havacılık Yüksekokulu",
+          "department": "Havacılık Yönetimi (İngilizce)*",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Uçak, Havacılık, Uzay Mühendisliği, Endüstri Mühendisliği, Lojistik Mühendisliği, Uluslararası Ticaret, Üretim Yönetimi, Yönetim ve Organizasyon alanlarından birinden doçent unvanına sahip olmak. Tercihen Havacılık alanında çalışmalar yapmış olmak. Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [
+            "Uçak, Havacılık, Uzay Mühendisliği, Endüstri Mühendisliği, Lojistik Mühendisliği, Uluslararası Ticaret, Üretim Yönetimi, Yönetim ve Organizasyon alanlarından birinden doçent unvanına sahip olmak. Tercihen Havacılık alanında çalışmalar yapmış olmak. Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "İşletme ve Yönetim Bilimleri Fakültesi",
+          "department": "Yönetim Bilişim Sistemleri (İngilizce)*",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilişim Sistemleri ve Teknolojileri, Teknoloji ve Bilgi Yönetimi, Veri Bilimi Analitiği, Yazılım Geliştirme, Yazılım Mühendisliği, Endüstri Mühendisliği, Veri Bilimi ve Analitiği, Sayısal Yöntemler, Yönetim Bilişim Sistemleri alanlarından birinden doktora derecesine sahip olmak. Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilişim Sistemleri ve Teknolojileri, Teknoloji ve Bilgi Yönetimi, Veri Bilimi Analitiği, Yazılım Geliştirme, Yazılım Mühendisliği, Endüstri Mühendisliği, Veri Bilimi ve Analitiği, Sayısal Yöntemler, Yönetim Bilişim Sistemleri alanlarından birinden doktora derecesine sahip olmak. Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik ve Mimarlık Fakültesi",
+          "department": "Bilgisayar Mühendisliği (İngilizce)*",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Yapay Zekâ ve Veri Mühendisliği, Siber Güvenlik, Veri Bilimi, Yönetim Bilişim Sistemleri veya Uygulamalı Matematik ve Bilgisayar alanlarından birinde doktora derecesine sahip olmak. Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Yapay Zekâ ve Veri Mühendisliği, Siber Güvenlik, Veri Bilimi, Yönetim Bilişim Sistemleri veya Uygulamalı Matematik ve Bilgisayar alanlarından birinde doktora derecesine sahip olmak. Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik ve Mimarlık Fakültesi",
+          "department": "Yapay Zekâ Mühendisliği (İngilizce)*",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 2,
+          "requirements": "Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Yapay Zekâ ve Veri Mühendisliği, Siber Güvenlik, Veri Bilimi, Yönetim Bilişim Sistemleri veya Uygulamalı Matematik ve Bilgisayar alanlarından birinde doktora derecesine sahip olmak ve yapay zekâ alanında çalışmalar yapmış olmak. Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Yapay Zekâ ve Veri Mühendisliği, Siber Güvenlik, Veri Bilimi, Yönetim Bilişim Sistemleri veya Uygulamalı Matematik ve Bilgisayar alanlarından birinde doktora derecesine sahip olmak ve yapay zekâ alanında çalışmalar yapmış olmak. Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik ve Mimarlık Fakültesi",
+          "department": "Yazılım Mühendisliği",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Yapay Zekâ ve Veri Mühendisliği, Siber Güvenlik, Veri Bilimi, Yönetim Bilişim Sistemleri veya Uygulamalı Matematik ve Bilgisayar alanlarından birinde doktora derecesine sahip olmak. Tercihen Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Yapay Zekâ ve Veri Mühendisliği, Siber Güvenlik, Veri Bilimi, Yönetim Bilişim Sistemleri veya Uygulamalı Matematik ve Bilgisayar alanlarından birinde doktora derecesine sahip olmak. Tercihen Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sanat ve Tasarım Fakültesi",
+          "department": "Dijital Oyun Tasarımı",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Grafik Tasarımı veya Görsel İletişim Tasarımı alanlarından birinden doktora/sanatta yeterlik derecesine sahip olmak. 3D Modelleme, hareketli grafik, animasyon alanlarında çalışmalar yapmış olmak. Unity ve/veya Unreal Engine oyun motorlarında deneyime sahip olmak; C# ve/veya C++ programlama dillerinden en az birinde yetkinlik göstermek. Tercihen oyun sektöründe oyun tasarımcısı olarak deneyime sahip olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Güzel Sanatlar",
+          "sartlar": [
+            "Grafik Tasarımı veya Görsel İletişim Tasarımı alanlarından birinden doktora/sanatta yeterlik derecesine sahip olmak. 3D Modelleme, hareketli grafik, animasyon alanlarında çalışmalar yapmış olmak.",
+            "Unity ve/veya Unreal Engine oyun motorlarında deneyime sahip olmak; C# ve/veya C++ programlama dillerinden en az birinde yetkinlik göstermek.",
+            "Tercihen oyun sektöründe oyun tasarımcısı olarak deneyime sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sanat ve Tasarım Fakültesi",
+          "department": "Dijital Oyun Tasarımı",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Grafik Tasarım, Görsel İletişim Tasarımı, Çizgi Film ve Animasyon, Dijital Oyun Tasarımı, Bilgisayar Oyunları, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar Programcılığı ve ilgili alanlardan birinden doktora/sanatta yeterlik derecesine sahip olmak. 3D Modelleme, hareketli grafik, animasyon alanlarının en az birinde çalışmalar yapmış olmak. Tercihen Unity veya Unreal Engine gibi bir oyun motorunda oyun geliştirme deneyimine sahip olmak ve C#, C++ gibi bir programlama dilinde yetkinlik göstermek.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Güzel Sanatlar",
+          "sartlar": [
+            "Grafik Tasarım, Görsel İletişim Tasarımı, Çizgi Film ve Animasyon, Dijital Oyun Tasarımı, Bilgisayar Oyunları, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar Programcılığı ve ilgili alanlardan birinden doktora/sanatta yeterlik derecesine sahip olmak. 3D Modelleme, hareketli grafik, animasyon alanlarının en az birinde çalışmalar yapmış olmak.",
+            "Tercihen Unity veya Unreal Engine gibi bir oyun motorunda oyun geliştirme deneyimine sahip olmak ve C#, C++ gibi bir programlama dilinde yetkinlik göstermek."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sanat ve Tasarım Fakültesi",
+          "department": "Çizgi Film ve Animasyon",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Çizgi Film ve Animasyon, Animasyon, Grafik Tasarımı, Görsel İletişim Tasarımı alanlarından birinden doktora/sanatta yeterlilik derecesine sahip olmak. Görsel tasarım veya animasyon alanında çalışmalar yapmış olmak. Tercihen 3D karakter modelleme, 2D animasyon, rigging, hareketli grafik, storyboard veya karakter tasarımı alanlarının birinde deneyime sahip olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Güzel Sanatlar",
+          "sartlar": [
+            "Çizgi Film ve Animasyon, Animasyon, Grafik Tasarımı, Görsel İletişim Tasarımı alanlarından birinden doktora/sanatta yeterlilik derecesine sahip olmak.",
+            "Görsel tasarım veya animasyon alanında çalışmalar yapmış olmak.",
+            "Tercihen 3D karakter modelleme, 2D animasyon, rigging, hareketli grafik, storyboard veya karakter tasarımı alanlarının birinde deneyime sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sosyal Bilimler Fakültesi",
+          "department": "Psikoloji",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Tıp fakültesi mezunu olmak ve Ruh Sağlığı ve Hastalıkları alanında tıpta uzmanlık eğitimini tamamlamış olmak. Yükseköğretim kurumlarında alanıyla ilgili ders verme deneyimine sahip olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Tıp fakültesi mezunu olmak ve Ruh Sağlığı ve Hastalıkları alanında tıpta uzmanlık eğitimini tamamlamış olmak.",
+            "Yükseköğretim kurumlarında alanıyla ilgili ders verme deneyimine sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Meslek Yüksekokulu",
+          "department": "Yapay Zekâ Operatörlüğü",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar Bilimleri, Bilgisayar Bilimleri ve Mühendisliği, Bilişim Sistemleri Mühendisliği, Elektrik ve/veya Elektronik Mühendisliği, Mekatronik Mühendisliği, Yapay Zekâ ve Veri Mühendisliği, Bilişim Sistemleri, Yapay Zeka Teknolojileri, Siber Güvenlik, Yönetim Bilişim Sistemleri, Veri Bilimi, Veri Analitiği, Uygulamalı Matematik ve Bilgisayar, İstatistik, Matematik Mühendisliği, Matematik, Endüstri Mühendisliği alanlarından birinden doktora derecesine sahip olmak. Tercihen Yapay Zekâ ve Makine Öğrenmesi veya Siber Güvenlik alanlarında konularında akademik çalışmalara sahip olmak ve Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar Bilimleri, Bilgisayar Bilimleri ve Mühendisliği, Bilişim Sistemleri Mühendisliği, Elektrik ve/veya Elektronik Mühendisliği, Mekatronik Mühendisliği, Yapay Zekâ ve Veri Mühendisliği, Bilişim Sistemleri, Yapay Zeka Teknolojileri, Siber Güvenlik, Yönetim Bilişim Sistemleri, Veri Bilimi, Veri Analitiği, Uygulamalı Matematik ve Bilgisayar, İstatistik, Matematik Mühendisliği, Matematik, Endüstri Mühendisliği alanlarından birinden doktora derecesine sahip olmak. Tercihen Yapay Zekâ ve Makine Öğrenmesi veya Siber Güvenlik alanlarında konularında akademik çalışmalara sahip olmak ve Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Meslek Yüksekokulu",
+          "department": "Bilişim Güvenliği Teknolojisi",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar Bilimleri, Bilgisayar Bilimi ve Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilişim Sistemleri, Yönetim Bilişim Sistemleri, Siber Güvenlik, Bilgi Güvenliği Mühendisliği, Bilgi Güvenliği Mühendisliği ve Kriptografi, Kriptografi, Elektrik Mühendisliği, Elektrik-Elektronik Mühendisliği, Mekatronik Mühendisliği, Endüstri Mühendisliği, Matematik Mühendisliği, Yapay Zeka Teknolojileri, Veri Bilimi, Veri Analitiği, Uygulamalı Matematik ve Bilgisayar, Matematik-Bilgisayar, Matematik, Bilgisayar ve Öğretim Teknolojileri Eğitimi alanlarından birinde doktora derecesine sahip olmak. Tercihen Yükseköğretim kurumlarında ders verme deneyimine sahip olmak. Tercihen ağ ve sistem güvenliği, güvenlik duvarları, saldırı tespit ve önleme sistemleri, güvenli yazılım geliştirme, veri tabanı güvenliği veya uygulamalı kriptografi konularından en az birinde akademik çalışma yapmış olmak ve Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar Bilimleri, Bilgisayar Bilimi ve Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilişim Sistemleri, Yönetim Bilişim Sistemleri, Siber Güvenlik, Bilgi Güvenliği Mühendisliği, Bilgi Güvenliği Mühendisliği ve Kriptografi, Kriptografi, Elektrik Mühendisliği, Elektrik-Elektronik Mühendisliği, Mekatronik Mühendisliği, Endüstri Mühendisliği, Matematik Mühendisliği, Yapay Zeka Teknolojileri, Veri Bilimi, Veri Analitiği, Uygulamalı Matematik ve Bilgisayar, Matematik-Bilgisayar, Matematik, Bilgisayar ve Öğretim Teknolojileri Eğitimi alanlarından birinde doktora derecesine sahip olmak. Tercihen Yükseköğretim kurumlarında ders verme deneyimine sahip olmak. Tercihen ağ ve sistem güvenliği, güvenlik duvarları, saldırı tespit ve önleme sistemleri, güvenli yazılım geliştirme, veri tabanı güvenliği veya uygulamalı kriptografi konularından en az birinde akademik çalışma yapmış olmak ve Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Meslek Yüksekokulu",
+          "department": "Büyük Veri Analistliği",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 2,
+          "requirements": "Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Bilgisayar Bilimleri ve Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri, Bilişim Sistemleri Mühendisliği, Yönetim Bilişim Sistemleri, Bilgi Teknolojileri, Veri Bilimi ve Yapay Zekâ, Akıllı Sistemler Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Yapay Zekâ Mühendisliği, Yapay Zekâ ve Akıllı Sistemler, Elektronik ve Haberleşme Mühendisliği, Kontrol ve Otomasyon Mühendisliği, Endüstri Mühendisliği, Matematik Mühendisliği, Uygulamalı Matematik ve Bilgisayar, Uygulamalı Matematik ve Bilgisayar Bilimleri, Uygulamalı Matematik, Matematik-Bilgisayar, Matematik, İstatistik veya Bilgisayar ve Öğretim Teknolojileri Eğitimi alanlarından birinde doktora derecesine sahip olmak. Tercihen Yükseköğretim kurumlarında ders verme deneyimine sahip olmak. Tercihen büyük veri, veri bilimi, veri analitiği, veri madenciliği, makine öğrenmesi veya yapay zekâ alanlarından en az birinde bilimsel çalışma yapmış olmak. Tercihen Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Bilgisayar Bilimleri ve Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri, Bilişim Sistemleri Mühendisliği, Yönetim Bilişim Sistemleri, Bilgi Teknolojileri, Veri Bilimi ve Yapay Zekâ, Akıllı Sistemler Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Yapay Zekâ Mühendisliği, Yapay Zekâ ve Akıllı Sistemler, Elektronik ve Haberleşme Mühendisliği, Kontrol ve Otomasyon Mühendisliği, Endüstri Mühendisliği, Matematik Mühendisliği, Uygulamalı Matematik ve Bilgisayar, Uygulamalı Matematik ve Bilgisayar Bilimleri, Uygulamalı Matematik, Matematik-Bilgisayar, Matematik, İstatistik veya Bilgisayar ve Öğretim Teknolojileri Eğitimi alanlarından birinde doktora derecesine sahip olmak. Tercihen Yükseköğretim kurumlarında ders verme deneyimine sahip olmak. Tercihen büyük veri, veri bilimi, veri analitiği, veri madenciliği, makine öğrenmesi veya yapay zekâ alanlarından en az birinde bilimsel çalışma yapmış olmak. Tercihen Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizc.",
+            "dil puanı almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Meslek Yüksekokulu",
+          "department": "Aşçılık",
+          "title": "ÖĞRETİM GÖREVLİSİ",
+          "count": 1,
+          "requirements": "Gastronomi alanında lisans ve yüksek lisans derecesine sahip olmak. Asya Mutfağı, Gıda Güvenilirliği ve Hijyen konularında uzmanlığa ve yükseköğretim kurumlarında alanıyla ilgili en az dört yarıyıl ders verme deneyimine sahip olmak.",
+          "alesRequired": true,
+          "alesScore": null,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 85,
+          "foreignLanguageExam": "YDS",
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [
+            "Gastronomi alanında lisans ve yüksek lisans derecesine sahip olmak.",
+            "Asya Mutfağı, Gıda Güvenilirliği ve Hijyen konularında uzmanlığa ve yükseköğretim kurumlarında alanıyla ilgili en az dört yarıyıl ders verme deneyimine sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Beykoz Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ VE ÖĞRETİM GÖREVLİSİ ALIM İLANI Üniversitemiz çeşitli bölümlerine 2547 sayılı Yükseköğretim Kanunu ve Öğretim Üyeliğine Yükseltilme ve Atama Yönetmeliğinin ilgili maddelerine göre Öğretim Üyeleri (profesör, doçent, doktor öğretim üyesi) ve 09.11.2018",
+      "applicationDocuments": []
+    },
     {
       "university": "KOCAELİ SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ",
       "city": "Kocaeli̇",
