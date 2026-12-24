@@ -1,5 +1,591 @@
 {
-  "lastUpdated": "2026-12-24T07:35:20.202Z",
+  "lastUpdated": "2026-12-24T15:26:15.210846+00:00",
   "source": "ilan.gov.tr",
-  "ads": []
+  "ads": [
+    {
+      "university": "SİİRT ÜNİVERSİTESİ",
+      "city": "Si̇i̇rt",
+      "uniType": "Devlet",
+      "url": "https://www.ilan.gov.tr/ilan/2336880/kamu-akademik-personel-akademik-personel-alimlari-siirt-universitesi-duzeltme-ilani-",
+      "ilanNo": "YOK853882",
+      "publishDate": "2026-12-23T21:00:01+00:00",
+      "deadline": null,
+      "detectedTitles": [
+        "DR. ÖĞR. ÜYESİ",
+        "PROFESÖR",
+        "ÖĞRETİM GÖREVLİSİ"
+      ],
+      "positions": [
+        {
+          "faculty": "İKTİSADİ VE İDARİ BİLİMLER FAKÜLTESİ",
+          "department": "SOSYAL HİZMETLER",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Sosyoloji alanında doktora yapmış olmak; Tepkisel sekülerleşme ile dijitalleşme ve ailenin dönüşümü konularında çalışmaları bulunmak.",
+          "alesRequired": true,
+          "alesScore": 56,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 56,
+          "foreignLanguageExam": null,
+          "derece": 2,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Sosyoloji alanında doktora yapmış olmak; Tepkisel sekülerleşme ile dijitalleşme ve ailenin dönüşümü konularında çalışmaları bulunmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "İLAHİYAT FAKÜLTESİ",
+          "department": "İSLAM TARİHİ",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Doçentlik unvanını ilgili alanda almış olmak; Haçlı seferlerinde Almanlar ve Onlar tarafından kurulan şövalye tarikatları hakkında çalışmaları bulunmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 56,
+          "foreignLanguageExam": null,
+          "derece": 1,
+          "temelAlan": "İlahiyat",
+          "sartlar": [
+            "Doçentlik unvanını ilgili alanda almış olmak; Haçlı seferlerinde Almanlar ve Onlar tarafından kurulan şövalye tarikatları hakkında çalışmaları bulunmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "TEKNİK BİLİMLER MYO",
+          "department": "BİTKİSEL VE HAYVANSAL ÜRETİM",
+          "title": "ÖĞRETİM GÖREVLİSİ",
+          "count": 3,
+          "requirements": "Veteriner Fakültesi mezunu olup, Veteriner Klinik Öncesi Bilimleri bölümü, anabilim dallarından birinde tezli yüksek lisans yapmış olmak. Ana arı yetiştiriciliği ve arıcılık eğitimi alanlarında sertifikaya sahip olmak.",
+          "alesRequired": true,
+          "alesScore": 56,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": 56,
+          "foreignLanguageExam": null,
+          "derece": 5,
+          "temelAlan": null,
+          "sartlar": [
+            "Veteriner Fakültesi mezunu olup, Veteriner Klinik Öncesi Bilimleri bölümü, anabilim dallarından birinde tezli yüksek lisans yapmış olmak.",
+            "Ana arı yetiştiriciliği ve arıcılık eğitimi alanlarında sertifikaya sahip olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Siirt Üniversitesi Rektörlüğünden DÜZELTME İLANI Üniversitemizin Akademik Birimlerinde ihtiyaç duyulan Öğretim Elemanı alımı ile ilgili olarak hazırlanan ilan metni, 22.12.2026 tarih ve 33468 sayılı Resmî Gazete'de aslına uygun olarak yayımlanmıştır. Ancak 2026 - 14 ve 15 ile 2026-56-57 ve 58 ilan n",
+      "applicationDocuments": []
+    },
+    {
+      "university": "İSTANBUL BEYKENT ÜNİVERSİTESİ",
+      "city": "İstanbul",
+      "uniType": "Vakıf",
+      "url": "https://www.ilan.gov.tr/ilan/2336877/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-ogretim-uyesi-alim-ilani",
+      "ilanNo": "YOK853881",
+      "publishDate": "2026-12-23T21:00:01+00:00",
+      "deadline": "2027-01-07T23:59:00+00:00",
+      "detectedTitles": [
+        "PROFESÖR",
+        "DOÇENT",
+        "DR. ÖĞR. ÜYESİ"
+      ],
+      "positions": [
+        {
+          "faculty": "Fen Edebiyat Fakültesi",
+          "department": "*Psikoloji (İngilizce)",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Psikoloji alanında lisans mezunu olup, Klinik Psikoloji, Uygulamalı Psikoloji, Deneysel Psikoloji veya Gelişim Psikolojisi alanlarından birinde doçentlik unvanını almış olmak. Yükseköğretim Kurumlarında en az 1 (bir) yıl ders vermiş olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Filoloji",
+          "sartlar": [
+            "Psikoloji alanında lisans mezunu olup, Klinik Psikoloji, Uygulamalı Psikoloji, Deneysel Psikoloji veya Gelişim Psikolojisi alanlarından birinde doçentlik unvanını almış olmak.",
+            "Yükseköğretim Kurumlarında en az 1 (bir) yıl ders vermiş olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Fen Edebiyat Fakültesi",
+          "department": "*Psikoloji (İngilizce)",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Psikoloji alanında lisans mezunu olup, Klinik Psikoloji, Uygulamalı Psikoloji, Deneysel Psikoloji veya Gelişim Psikolojisi alanlarından birinde doçentlik unvanını almış olmak. Yükseköğretim Kurumlarında en az 1 (bir) yıl ders vermiş olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Filoloji",
+          "sartlar": [
+            "Psikoloji alanında lisans mezunu olup, Klinik Psikoloji, Uygulamalı Psikoloji, Deneysel Psikoloji veya Gelişim Psikolojisi alanlarından birinde doçentlik unvanını almış olmak.",
+            "Yükseköğretim Kurumlarında en az 1 (bir) yıl ders vermiş olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Fen Edebiyat Fakültesi",
+          "department": "*Psikoloji (İngilizce)",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Psikoloji alanında lisans mezunu olup, Klinik Psikoloji, Uygulamalı Psikoloji, Deneysel Psikoloji veya Gelişim Psikolojisi alanlarından birinde doktora yapmış olmak. Yükseköğretim Kurumlarında en az 1 (bir) yıl ders vermiş olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Filoloji",
+          "sartlar": [
+            "Psikoloji alanında lisans mezunu olup, Klinik Psikoloji, Uygulamalı Psikoloji, Deneysel Psikoloji veya Gelişim Psikolojisi alanlarından birinde doktora yapmış olmak.",
+            "Yükseköğretim Kurumlarında en az 1 (bir) yıl ders vermiş olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Fen Edebiyat Fakültesi",
+          "department": "Matematik ve Bilgisayar Bilimleri",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar ve Öğretim Teknolojileri, Bilgisayar Bilimleri ve Mühendisliği, Bilgisayar Bilimleri, Bilişim Sistemleri Mühendisliği, Bilgi Teknolojileri, Bilişim Sistemleri ve Teknolojileri, Veri Bilimi ve Analitiği, Enformatik, Yönetim Bilişim Sistemleri, Yapay Zeka Teknolojileri ve Sistem Analizi alanlarından birinde doçentlik unvanını almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Fen Bilimleri",
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar ve Öğretim Teknolojileri, Bilgisayar Bilimleri ve Mühendisliği, Bilgisayar Bilimleri, Bilişim Sistemleri Mühendisliği, Bilgi Teknolojileri, Bilişim Sistemleri ve Teknolojileri, Veri Bilimi ve Analitiği, Enformatik, Yönetim Bilişim Sistemleri, Yapay Zeka Teknolojileri ve Sistem Analizi alanlarından birinde doçentlik unvanını almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Fen Edebiyat Fakültesi",
+          "department": "Matematik ve Bilgisayar Bilimleri",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar ve Öğretim Teknolojileri, Bilgisayar Bilimleri ve Mühendisliği, Bilgisayar Bilimleri, Bilişim Sistemleri Mühendisliği, Bilgi Teknolojileri, Bilişim Sistemleri ve Teknolojileri, Veri Bilimi ve Analitiği, Enformatik, Yönetim Bilişim Sistemleri, Yapay Zeka Teknolojileri ve Sistem Analizi alanlarından birinde doçentlik unvanını almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Fen Bilimleri",
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar ve Öğretim Teknolojileri, Bilgisayar Bilimleri ve Mühendisliği, Bilgisayar Bilimleri, Bilişim Sistemleri Mühendisliği, Bilgi Teknolojileri, Bilişim Sistemleri ve Teknolojileri, Veri Bilimi ve Analitiği, Enformatik, Yönetim Bilişim Sistemleri, Yapay Zeka Teknolojileri ve Sistem Analizi alanlarından birinde doçentlik unvanını almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Fen Edebiyat Fakültesi",
+          "department": "Matematik ve Bilgisayar Bilimleri",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar ve Öğretim Teknolojileri, Bilgisayar Bilimleri ve Mühendisliği, Bilgisayar Bilimleri, Bilişim Sistemleri Mühendisliği, Bilgi Teknolojileri, Bilişim Sistemleri ve Teknolojileri, Veri Bilimi ve Analitiği, Enformatik, Yönetim Bilişim Sistemleri, Yapay Zeka Teknolojileri ve Sistem Analizi alanlarından birinde doktora yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Fen Bilimleri",
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar ve Öğretim Teknolojileri, Bilgisayar Bilimleri ve Mühendisliği, Bilgisayar Bilimleri, Bilişim Sistemleri Mühendisliği, Bilgi Teknolojileri, Bilişim Sistemleri ve Teknolojileri, Veri Bilimi ve Analitiği, Enformatik, Yönetim Bilişim Sistemleri, Yapay Zeka Teknolojileri ve Sistem Analizi alanlarından birinde doktora yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik-Mimarlık Fakültesi",
+          "department": "*Bilgisayar Mühendisliği (İngilizce)",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar Bilimleri, Bilgisayar Yazılımı, Bilgisayar Donanımı alanlarından birinde doçentlik unvanını almış olmak. Yükseköğretim Kurumlarında en az 1 (bir) yıl ders vermiş olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar Bilimleri, Bilgisayar Yazılımı, Bilgisayar Donanımı alanlarından birinde doçentlik unvanını almış olmak.",
+            "Yükseköğretim Kurumlarında en az 1 (bir) yıl ders vermiş olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik-Mimarlık Fakültesi",
+          "department": "*Bilgisayar Mühendisliği (İngilizce)",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar Bilimleri, Bilgisayar Yazılımı, Bilgisayar Donanımı alanlarından birinde doçentlik unvanını almış olmak. Yükseköğretim Kurumlarında en az 1 (bir) yıl ders vermiş olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar Bilimleri, Bilgisayar Yazılımı, Bilgisayar Donanımı alanlarından birinde doçentlik unvanını almış olmak.",
+            "Yükseköğretim Kurumlarında en az 1 (bir) yıl ders vermiş olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Mühendislik-Mimarlık Fakültesi",
+          "department": "*Bilgisayar Mühendisliği (İngilizce)",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar Bilimleri, Bilgisayar Yazılımı, Bilgisayar Donanımı alanlarından birinde doktora yapmış olmak. Yükseköğretim Kurumlarında en az 1 (bir) yıl ders vermiş olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Mühendislik",
+          "sartlar": [
+            "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar Bilimleri, Bilgisayar Yazılımı, Bilgisayar Donanımı alanlarından birinde doktora yapmış olmak.",
+            "Yükseköğretim Kurumlarında en az 1 (bir) yıl ders vermiş olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "İktisadi ve İdari Bilimler Fakültesi",
+          "department": "*İktisat (İngilizce)",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Makro İktisat veya Mikro İktisat alanlarından birinde doktora yapmış olmak. Yükseköğretim Kurumlarında en az 1 (bir) yıl ders vermiş olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Makro İktisat veya Mikro İktisat alanlarından birinde doktora yapmış olmak.",
+            "Yükseköğretim Kurumlarında en az 1 (bir) yıl ders vermiş olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "İktisadi ve İdari Bilimler Fakültesi",
+          "department": "Turizm İşletmeciliği",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Turizm alanında doçentlik unvanını almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Sosyal Bilimler",
+          "sartlar": [
+            "Turizm alanında doçentlik unvanını almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Diş Hekimliği Fakültesi",
+          "department": "Protetik Diş Tedavisi ABD",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Protetik Diş Tedavisi alanında doktora yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Protetik Diş Tedavisi alanında doktora yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sağlık Bilimleri Fakültesi",
+          "department": "Ebelik",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "Ebelik alanında doçentlik unvanını almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Ebelik alanında doçentlik unvanını almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sağlık Bilimleri Fakültesi",
+          "department": "Ebelik",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "Ebelik alanında doçentlik unvanını almış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Ebelik alanında doçentlik unvanını almış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "Sağlık Bilimleri Fakültesi",
+          "department": "Ebelik",
+          "title": "DR. ÖĞR. ÜYESİ",
+          "count": 1,
+          "requirements": "Ebelik Alanında doktora yapmış olmak.",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": "Sağlık Bilimleri",
+          "sartlar": [
+            "Ebelik Alanında doktora yapmış olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "İstanbul Beykent Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemize 2547 sayılı Yükseköğretim Kanunu ve “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği” ile “İstanbul Beykent Üniversitesi Öğretim Üyeliğine Yükseltme ve Atama Yönergesi” (https://www.beykent.edu.tr/yonetmelikler-",
+      "applicationDocuments": []
+    },
+    {
+      "university": "IĞDIR ÜNİVERSİTESİ",
+      "city": "Iğdir",
+      "uniType": "Devlet",
+      "url": "https://www.ilan.gov.tr/ilan/2336854/kamu-akademik-personel-akademik-personel-alimlari-igdir-universitesi-rektorlugu-ogretim-gorevlisi-alim-ilani",
+      "ilanNo": "YOK853880",
+      "publishDate": "2026-12-23T21:00:01+00:00",
+      "deadline": "2027-01-08T23:59:00+00:00",
+      "detectedTitles": [
+        "ÖĞRETİM GÖREVLİSİ"
+      ],
+      "positions": [
+        {
+          "faculty": "Iğdır Meslek Yüksekokulu",
+          "department": "Muhasebe ve Vergi Bölümü",
+          "title": "ÖĞRETİM GÖREVLİSİ",
+          "count": 1,
+          "requirements": "Bankacılık ve Finans lisans mezunu olmak, sermaye piyasaları alanında tezli yüksek lisans yapmış olmak. Belgelendirmek koşuluyla, sermaye piyasaları, türev piyasalar ve finansal tablolar analizi konularında deneyim sahibi olmak.",
+          "alesRequired": true,
+          "alesScore": 70,
+          "alesType": "SAY",
+          "foreignLanguageRequired": true,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": 4,
+          "temelAlan": null,
+          "sartlar": [
+            "Bankacılık ve Finans lisans mezunu olmak, sermaye piyasaları alanında tezli yüksek lisans yapmış olmak.",
+            "Belgelendirmek koşuluyla, sermaye piyasaları, türev piyasalar ve finansal tablolar analizi konularında deneyim sahibi olmak."
+          ],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Iğdır Üniversitesi Rektörlüğünden: ÖĞRETİM GÖREVLİSİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 10.07.2018 tarihli Resmi Gazete ’de yayımlanan Genel Kadro ve Usulü Hakkında 2 Sayılı Cumhurbaşkanlığı Kararnamesi, 2547 Sayılı Kanun’un ilgili maddeleri ve 09.11.2018 tarihli Resmi Gazete",
+      "applicationDocuments": []
+    },
+    {
+      "university": "IĞDIR ÜNİVERSİTESİ",
+      "city": "Iğdir",
+      "uniType": "Devlet",
+      "url": "https://www.ilan.gov.tr/ilan/2336850/kamu-akademik-personel-akademik-personel-alimlari-igdir-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+      "ilanNo": "YOK853879",
+      "publishDate": "2026-12-23T21:00:01+00:00",
+      "deadline": null,
+      "detectedTitles": [
+        "PROFESÖR",
+        "DOÇENT",
+        "UZMAN"
+      ],
+      "positions": [
+        {
+          "faculty": "",
+          "department": "",
+          "title": "PROFESÖR",
+          "count": 4,
+          "requirements": "",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 4,
+          "requirements": "",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "",
+          "department": "",
+          "title": "UZMAN",
+          "count": 1,
+          "requirements": "",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Iğdır Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 Sayılı Kanunun ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmelik’in ilgili maddeleri uyarınca öğretim üyesi alınacaktır. Başvuracak adayların, 657 Sayılı Kanunun 48. maddesindeki genel",
+      "applicationDocuments": []
+    },
+    {
+      "university": "GİRESUN ÜNİVERSİTESİ",
+      "city": "Gi̇resun",
+      "uniType": "Devlet",
+      "url": "https://www.ilan.gov.tr/ilan/2336849/kamu-akademik-personel-akademik-personel-alimlari-giresun universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+      "ilanNo": "YOK853878",
+      "publishDate": "2026-12-23T21:00:01+00:00",
+      "deadline": "2027-01-08T23:59:00+00:00",
+      "detectedTitles": [
+        "PROFESÖR",
+        "DOÇENT",
+        "UZMAN"
+      ],
+      "positions": [
+        {
+          "faculty": "",
+          "department": "",
+          "title": "PROFESÖR",
+          "count": 1,
+          "requirements": "",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "",
+          "department": "",
+          "title": "DOÇENT",
+          "count": 1,
+          "requirements": "",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        },
+        {
+          "faculty": "",
+          "department": "",
+          "title": "UZMAN",
+          "count": 1,
+          "requirements": "",
+          "alesRequired": false,
+          "alesScore": null,
+          "alesType": null,
+          "foreignLanguageRequired": false,
+          "foreignLanguageScore": null,
+          "foreignLanguageExam": null,
+          "derece": null,
+          "temelAlan": null,
+          "sartlar": [],
+          "kanunMaddesi": null,
+          "yasSiniri": null
+        }
+      ],
+      "contentSnippet": "Giresun Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemiz birimlerine 2547 sayılı Yükseköğretim Kanunu, 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesi, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ve Giresun Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönerge",
+      "applicationDocuments": []
+    }
+  ]
 }
